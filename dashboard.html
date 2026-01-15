@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dashboard | IsiZulu Corpus Project</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<!-- All styles are now loaded from style.css for consistency -->
+</head>
+<body>
+	<!-- Sidebar Start -->
+	<div class="sidebar">
+		<a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+	</div>
+	<div class="user-popup" id="userPopup">
+		<div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+		<a href="dashboard.html">Dashboard</a>
+		<a href="#" id="logoutLink">Logout</a>
+		<a href="#">View Profile</a>
+	</div>
+	<!-- Sidebar End -->
+	<div class="container">
+		<header>
+			<h1>Dashboard</h1>
+		</header>
+		<nav>
+			<a href="index.html">Home</a>
+			<a href="about.html">About</a>
+			<a href="corpus.html">Corpus</a>
+		</nav>
+		<main style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.5em; align-items: center;">
+			<section class="card" style="max-width: 700px; margin: 0 auto;">
+				<h2>Welcome to Your Dashboard</h2>
+				<div id="user-info" style="margin-bottom: 1.5em;">
+					<strong>User:</strong> <span id="dashboard-username">-</span><br>
+					<strong>Email:</strong> <span id="dashboard-email">-</span><br>
+				</div>
+				<p>Here you can manage your account, view your activity, and access personalized features.</p>
+				<ul style="text-align:left; max-width:600px; margin:0 auto; color:#1565c0; font-size:1.08em;">
+					<li>Track your recent searches and contributions to the corpus</li>
+					<li>See personalized insights based on your activity</li>
+					<li>Access quick links to explore IsiZulu texts and translations</li>
+					<li>Update your profile and manage your preferences</li>
+				</ul>
+			</section>
+			<section class="card" style="max-width: 700px; margin: 0 auto;">
+				<h3>Your Recent Activity</h3>
+				<div id="recent-activity" class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center;">
+					<!-- Recent activity will be loaded here -->
+				</div>
+			</section>
+			<section class="card" style="max-width: 700px; margin: 0 auto;">
+				<h3>Corpus Insights</h3>
+				<div id="corpus-insights" class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center;">
+					<!-- Corpus stats will be loaded here -->
+				</div>
+				<p style="margin-top:1em; color:#1976d2;">Get a snapshot of the IsiZulu corpus: total words, translations, and more. Use these insights to guide your research or language learning journey.</p>
+			</section>
+			<section class="card" style="max-width: 700px; margin: 0 auto;">
+				<h3>Quick Links</h3>
+				<div class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center;">
+					<div class="card" style="min-width: 180px; max-width: 220px;"><a href="corpus.html">Search Corpus</a></div>
+					<div class="card" style="min-width: 180px; max-width: 220px;"><a href="about.html">About the Project</a></div>
+				</div>
+			</section>
+		</main>
+		<footer>
+			<p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+		</footer>
+	</div>
+	<script>
+		// Sidebar logic
+		const userIcon = document.getElementById('userIcon');
+		const userPopup = document.getElementById('userPopup');
+		document.addEventListener('click', function(e) {
+			if (userIcon.contains(e.target)) {
+				userPopup.classList.toggle('active');
+			} else if (!userPopup.contains(e.target)) {
+				userPopup.classList.remove('active');
+			}
+		});
+		document.getElementById('logoutLink').onclick = function() {
+			alert('Logged out!');
+			userPopup.classList.remove('active');
+		};
+		// Dashboard dynamic data
+		document.addEventListener('DOMContentLoaded', function() {
+			// Load user info from localStorage
+			const user = JSON.parse(localStorage.getItem('user') || '{}');
+			document.getElementById('dashboard-username').textContent = user.username || '-';
+			document.getElementById('dashboard-email').textContent = user.email || '-';
+			// Load recent activity (stub)
+			const activity = JSON.parse(localStorage.getItem('recentActivity') || '[]');
+			const activityDiv = document.getElementById('recent-activity');
+			activityDiv.innerHTML = activity.length ? activity.map(a => `<div class="card">${a}</div>`).join('') : '<div class="card">No recent activity.</div>';
+			// Load corpus insights (stub)
+			const corpusStats = JSON.parse(localStorage.getItem('corpusStats') || '{}');
+			const insightsDiv = document.getElementById('corpus-insights');
+			insightsDiv.innerHTML = corpusStats.totalWords ? `<div class="card">Total Words: ${corpusStats.totalWords}</div><div class="card">Total Translations: ${corpusStats.totalTranslations}</div>` : '<div class="card">No corpus data available.</div>';
+		});
+	</script>

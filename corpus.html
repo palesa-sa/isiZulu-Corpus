@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corpus | IsiZulu Corpus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!-- Sidebar Start -->
+        <div class="sidebar">
+            <a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+        </div>
+        <div class="user-popup" id="userPopup">
+            <div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#" id="logoutLink">Logout</a>
+            <a href="profile.html">View Profile</a>
+        </div>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- All styles are now loaded from style.css for consistency -->
+        <script>
+            const userIcon = document.getElementById('userIcon');
+            const userPopup = document.getElementById('userPopup');
+            document.addEventListener('click', function(e) {
+                if (userIcon.contains(e.target)) {
+                    userPopup.classList.toggle('active');
+                } else if (!userPopup.contains(e.target)) {
+                    userPopup.classList.remove('active');
+                }
+            });
+            document.getElementById('logoutLink').onclick = function() {
+                alert('Logged out!');
+                userPopup.classList.remove('active');
+            };
+        </script>
+        <!-- Sidebar End -->
+    <div class="container">
+        <header>
+            <h1>IsiZulu Corpus Search</h1>
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="corpus.html">Corpus</a>
+
+        </nav>
+        <main style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.5em; align-items: center;">
+            <section class="card card-content">
+                <h2>Search the IsiZulu Corpus</h2>
+                <div class="corpus-textbox" style="text-align:center;">
+                    Explore a rich collection of IsiZulu words, phrases, and their English translations. Use the search below to find word meanings, usage examples, synonyms, and more. This tool is designed for students, educators, researchers, and anyone interested in the IsiZulu language.
+                </div>
+                <form id="searchForm" style="display: flex; gap: 0; align-items: center; justify-content: center; width: 100%; max-width: 500px; margin: 0 auto 1.5em auto;">
+                    <input type="text" id="searchInput" name="search" placeholder="Enter a word or phrase..." required style="flex:1; padding: 12px 18px; border: 1px solid #1976d2; border-radius: 18px 0 0 18px; background: rgba(255,255,255,0.35); color: #1565c0; font-size: 1em; outline: none; box-shadow: 0 2px 8px rgba(21,101,192,0.10); backdrop-filter: blur(8px) saturate(180%); -webkit-backdrop-filter: blur(8px) saturate(180%);">
+                    <button type="submit" style="padding: 12px 28px; background: linear-gradient(120deg, #1976d2 60%, #64b5f6 100%); color: #fff; border: none; border-radius: 0 18px 18px 0; font-size: 1em; cursor: pointer; font-weight: 600; box-shadow: 0 2px 8px rgba(21,101,192,0.10); transition: background 0.2s;">
+                        Search
+                    </button>
+                </form>
+                <div id="results">
+                    <!-- Search results and word frequency will appear here -->
+                </div>
+                <div class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center; margin-top: 1.5em;">
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Find IsiZulu words and their English equivalents</div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;">See word frequency and usage in real context</div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Discover related phrases and synonyms</div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Enhance your vocabulary and language skills</div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+        <script src="sidebar.js"></script>
+        <script>
+        // Load the JSON data (for demo, embedded as a variable)
+        const zuluData = {
+            "translations": [
+                {"isizulu_text": "njengoba", "english_translation": "as", "frequency": 1, "usage": "Used to indicate a reason or manner, e.g., Njengoba ufika, as you arrive.", "phrases": ["njengoba nje"], "synonyms": ["ngokunjalo"]},
+                {"isizulu_text": "ngi", "english_translation": "I", "frequency": 2, "usage": "First person singular pronoun, e.g., Ngi hamba, I am walking.", "phrases": ["ngi hamba"], "synonyms": []},
+                {"isizulu_text": "wakhe", "english_translation": "his", "frequency": 3, "usage": "Possessive pronoun, e.g., Umuzi wakhe, his house.", "phrases": ["umuntu wakhe"], "synonyms": []},
+                {"isizulu_text": "ukuthi", "english_translation": "that", "frequency": 4, "usage": "Conjunction or pronoun, e.g., Ngiyazi ukuthi uyafika, I know that you are arriving.", "phrases": ["ukuthi nje"], "synonyms": []},
+                {"isizulu_text": "yena", "english_translation": "he", "frequency": 5, "usage": "Third person pronoun, e.g., Yena uyasebenza, he is working.", "phrases": ["yena uqobo"], "synonyms": []},
+                {"isizulu_text": "kwaba", "english_translation": "was", "frequency": 6, "usage": "Past tense of to be, e.g., Kwaba kuhle, it was good.", "phrases": ["kwaba njalo"], "synonyms": []},
+                {"isizulu_text": "ngoba", "english_translation": "for", "frequency": 7, "usage": "Conjunction indicating reason, e.g., Ngihamba ngoba ngifuna, I am going for I want to.", "phrases": ["ngoba nje"], "synonyms": ["ngokuba"]},
+                {"isizulu_text": "ku", "english_translation": "on", "frequency": 8, "usage": "Preposition, e.g., Ku mesa, on the table.", "phrases": ["ku noma"], "synonyms": []},
+                {"isizulu_text": "kukhona", "english_translation": "are", "frequency": 9, "usage": "Existential verb, e.g., Kukhona abantu, there are people.", "phrases": ["kukhona okunye"], "synonyms": []},
+                {"isizulu_text": "nge", "english_translation": "with", "frequency": 10, "usage": "Preposition, e.g., Nge peni, with a pen.", "phrases": ["nge nje"], "synonyms": []},
+                {"isizulu_text": "uma", "english_translation": "when", "frequency": 11, "usage": "Conjunction for time, e.g., Uma ufika, when you arrive.", "phrases": ["uma nje"], "synonyms": []},
+                {"isizulu_text": "kanye", "english_translation": "once", "frequency": 12, "usage": "Adverb, e.g., Ngabona kanye, I saw once.", "phrases": ["kanye nje"], "synonyms": []}
+            ]
+        };
+
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const query = document.getElementById('searchInput').value.trim().toLowerCase();
+            if (!query) return;
+            // Find all matching instances
+            const matches = zuluData.translations.filter(item => item.isizulu_text.toLowerCase() === query);
+            let html = `<h3>Results for: <em>${query}</em></h3>`;
+            if (matches.length === 0) {
+                html += `<p>No results found.</p>`;
+            } else {
+                    matches.forEach((item, idx) => {
+                        html += `<div style="background:#f7f7f7; border-radius:6px; padding:1em; margin-bottom:1em;">
+                            <strong>IsiZulu:</strong> ${item.isizulu_text}<br>
+                            <strong>English:</strong> ${item.english_translation}<br>
+                            <strong>Frequency:</strong> ${item.frequency}<br>
+                            <strong>Usage:</strong> ${item.usage}<br>
+                            <strong>Phrases:</strong> ${item.phrases.join(', ')}<br>
+                            <strong>Synonyms:</strong> ${item.synonyms.join(', ') || 'None'}
+                        </div>`;
+                    });
+                }
+                document.getElementById('results').innerHTML = html;
+            });
+            </script>
+        </main>
+        <footer>
+            <p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,3394 @@
+{
+  "translations": [
+    {
+      "isizulu_text": "njengoba",
+      "english_translation": "as",
+      "frequency": 1,
+      "usage": "Used to indicate a reason or manner, e.g., Njengoba ufika, as you arrive.",
+      "phrases": ["njengoba nje"],
+      "synonyms": ["ngokunjalo"]
+    },
+    {
+      "isizulu_text": "ngi",
+      "english_translation": "I",
+      "frequency": 2,
+      "usage": "First person singular pronoun, e.g., Ngi hamba, I am walking.",
+      "phrases": ["ngi hamba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "wakhe",
+      "english_translation": "his",
+      "frequency": 3,
+      "usage": "Possessive pronoun, e.g., Umuzi wakhe, his house.",
+      "phrases": ["umuntu wakhe"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthi",
+      "english_translation": "that",
+      "frequency": 4,
+      "usage": "Conjunction or pronoun, e.g., Ngiyazi ukuthi uyafika, I know that you are arriving.",
+      "phrases": ["ukuthi nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "yena",
+      "english_translation": "he",
+      "frequency": 5,
+      "usage": "Third person pronoun, e.g., Yena uyasebenza, he is working.",
+      "phrases": ["yena uqobo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kwaba",
+      "english_translation": "was",
+      "frequency": 6,
+      "usage": "Past tense of to be, e.g., Kwaba kuhle, it was good.",
+      "phrases": ["kwaba njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngoba",
+      "english_translation": "for",
+      "frequency": 7,
+      "usage": "Conjunction indicating reason, e.g., Ngihamba ngoba ngifuna, I am going for I want to.",
+      "phrases": ["ngoba nje"],
+      "synonyms": ["ngokuba"]
+    },
+    {
+      "isizulu_text": "ku",
+      "english_translation": "on",
+      "frequency": 8,
+      "usage": "Preposition, e.g., Ku mesa, on the table.",
+      "phrases": ["ku noma"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kukhona",
+      "english_translation": "are",
+      "frequency": 9,
+      "usage": "Existential verb, e.g., Kukhona abantu, there are people.",
+      "phrases": ["kukhona okunye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "nge",
+      "english_translation": "with",
+      "frequency": 10,
+      "usage": "Preposition, e.g., Nge peni, with a pen.",
+      "phrases": ["nge nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "uma",
+      "english_translation": "when",
+      "frequency": 11,
+      "usage": "Conjunction for time, e.g., Uma ufika, when you arrive.",
+      "phrases": ["uma nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kanye",
+      "english_translation": "once",
+      "frequency": 12,
+      "usage": "Adverb, e.g., Ngabona kanye, I saw once.",
+      "phrases": ["kanye nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "lapho",
+      "english_translation": "where",
+      "frequency": 13,
+      "usage": "Adverb or conjunction, e.g., Lapho uhlala khona, where you live.",
+      "phrases": ["lapho kanye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngu",
+      "english_translation": "is",
+      "frequency": 14,
+      "usage": "Copulative, e.g., Ngu muntu, it is a person.",
+      "phrases": ["ngu lo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "wena",
+      "english_translation": "you",
+      "frequency": 15,
+      "usage": "Second person pronoun, e.g., Wena uyahamba, you are walking.",
+      "phrases": ["wena uqobo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "futhi",
+      "english_translation": "and",
+      "frequency": 16,
+      "usage": "Conjunction, e.g., Ngiyabona futhi ngiyathanda, I see and I like.",
+      "phrases": ["futhi nje"],
+      "synonyms": ["kwa"]
+    },
+    {
+      "isizulu_text": "kwa",
+      "english_translation": "at",
+      "frequency": 17,
+      "usage": "Preposition, e.g., Kwa Zulu, at Zululand.",
+      "phrases": ["kwa nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngesikhathi",
+      "english_translation": "during",
+      "frequency": 18,
+      "usage": "Preposition, e.g., Ngesikhathi sokudla, during meal time.",
+      "phrases": ["ngesikhathi esinye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngemuva",
+      "english_translation": "after",
+      "frequency": 19,
+      "usage": "Preposition, e.g., Ngemuva kwesikole, after school.",
+      "phrases": ["ngemuva kwalokho"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "phakathi",
+      "english_translation": "between",
+      "frequency": 20,
+      "usage": "Preposition, e.g., Phakathi kwabantu, between people.",
+      "phrases": ["phakathi nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuba",
+      "english_translation": "to be",
+      "frequency": 21,
+      "usage": "Infinitive verb, e.g., Ukuba umuntu, to be a person.",
+      "phrases": ["ukuba nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngaphambi",
+      "english_translation": "before",
+      "frequency": 22,
+      "usage": "Preposition, e.g., Ngaphambi kwesikole, before school.",
+      "phrases": ["ngaphambi kokuthi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "noma",
+      "english_translation": "or",
+      "frequency": 23,
+      "usage": "Conjunction, e.g., Noma uyafika, or you arrive.",
+      "phrases": ["noma kunjalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kufanele",
+      "english_translation": "must",
+      "frequency": 24,
+      "usage": "Modal verb, e.g., Kufanele uhambe, you must go.",
+      "phrases": ["kufanele nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngani",
+      "english_translation": "why",
+      "frequency": 25,
+      "usage": "Interrogative, e.g., Ufuna ngani, why do you want?",
+      "phrases": ["ngani nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuntu",
+      "english_translation": "person",
+      "frequency": 26,
+      "usage": "Noun, e.g., Umuntu omuhle, a good person.",
+      "phrases": ["umuntu omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "abantu",
+      "english_translation": "people",
+      "frequency": 27,
+      "usage": "Noun, e.g., Abantu abaningi, many people.",
+      "phrases": ["abantu abaningi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfana",
+      "english_translation": "boy",
+      "frequency": 28,
+      "usage": "Noun, e.g., Umfana omncane, a small boy.",
+      "phrases": ["umfana omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "intombazane",
+      "english_translation": "girl",
+      "frequency": 29,
+      "usage": "Noun, e.g., Intombazane encane, a small girl.",
+      "phrases": ["intombazane enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umama",
+      "english_translation": "mother",
+      "frequency": 30,
+      "usage": "Noun, e.g., Umama wami, my mother.",
+      "phrases": ["umama omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ubaba",
+      "english_translation": "father",
+      "frequency": 31,
+      "usage": "Noun, e.g., Ubaba wami, my father.",
+      "phrases": ["ubaba omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umntwana",
+      "english_translation": "child",
+      "frequency": 32,
+      "usage": "Noun, e.g., Umntwana omncane, a small child.",
+      "phrases": ["umntwana omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuzi",
+      "english_translation": "house",
+      "frequency": 33,
+      "usage": "Noun, e.g., Umuzi omkhulu, a big house.",
+      "phrases": ["umuzi omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isikole",
+      "english_translation": "school",
+      "frequency": 34,
+      "usage": "Noun, e.g., Isikole esikhulu, a big school.",
+      "phrases": ["isikole esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsebenzi",
+      "english_translation": "work",
+      "frequency": 35,
+      "usage": "Noun, e.g., Umsebenzi omuhle, good work.",
+      "phrases": ["umsebenzi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imali",
+      "english_translation": "money",
+      "frequency": 36,
+      "usage": "Noun, e.g., Imali eningi, a lot of money.",
+      "phrases": ["imali encane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isikhathi",
+      "english_translation": "time",
+      "frequency": 37,
+      "usage": "Noun, e.g., Isikhathi esiningi, a lot of time.",
+      "phrases": ["isikhathi esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "usuku",
+      "english_translation": "day",
+      "frequency": 38,
+      "usage": "Noun, e.g., Usuku oluhle, a good day.",
+      "phrases": ["usuku lonke"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyanga",
+      "english_translation": "month",
+      "frequency": 39,
+      "usage": "Noun, e.g., Inyanga eyodwa, one month.",
+      "phrases": ["inyanga entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umnyaka",
+      "english_translation": "year",
+      "frequency": 40,
+      "usage": "Noun, e.g., Umnyaka omusha, a new year.",
+      "phrases": ["umnyaka omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudla",
+      "english_translation": "food",
+      "frequency": 41,
+      "usage": "Noun, e.g., Ukudla okumnandi, delicious food.",
+      "phrases": ["ukudla kwasekhaya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "amanzi",
+      "english_translation": "water",
+      "frequency": 42,
+      "usage": "Noun, e.g., Amanzi ahlanzekile, clean water.",
+      "phrases": ["amanzi abandayo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isihlalo",
+      "english_translation": "chair",
+      "frequency": 43,
+      "usage": "Noun, e.g., Isihlalo esihle, a nice chair.",
+      "phrases": ["isihlalo esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "itafula",
+      "english_translation": "table",
+      "frequency": 44,
+      "usage": "Noun, e.g., Itafula elikhulu, a big table.",
+      "phrases": ["itafula elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "incwadi",
+      "english_translation": "book",
+      "frequency": 45,
+      "usage": "Noun, e.g., Incwadi enhle, a good book.",
+      "phrases": ["incwadi entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ipeni",
+      "english_translation": "pen",
+      "frequency": 46,
+      "usage": "Noun, e.g., Ipeni elimnyama, a black pen.",
+      "phrases": ["ipeni elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "iphepha",
+      "english_translation": "paper",
+      "frequency": 47,
+      "usage": "Noun, e.g., Iphepha elihlanzekile, clean paper.",
+      "phrases": ["iphepha elikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isithombe",
+      "english_translation": "picture",
+      "frequency": 48,
+      "usage": "Noun, e.g., Isithombe esihle, a nice picture.",
+      "phrases": ["isithombe esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umshini",
+      "english_translation": "machine",
+      "frequency": 49,
+      "usage": "Noun, e.g., Umshini omkhulu, a big machine.",
+      "phrases": ["umshini omusha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imoto",
+      "english_translation": "car",
+      "frequency": 50,
+      "usage": "Noun, e.g., Imoto entsha, a new car.",
+      "phrases": ["imoto enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ibhasi",
+      "english_translation": "bus",
+      "frequency": 51,
+      "usage": "Noun, e.g., Ibhasi elikhulu, a big bus.",
+      "phrases": ["ibhasi elisha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isitimela",
+      "english_translation": "train",
+      "frequency": 52,
+      "usage": "Noun, e.g., Isitimela esisheshayo, a fast train.",
+      "phrases": ["isitimela esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "indiza",
+      "english_translation": "airplane",
+      "frequency": 53,
+      "usage": "Noun, e.g., Indiza entsha, a new airplane.",
+      "phrases": ["indiza ekhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umkhumbi",
+      "english_translation": "ship",
+      "frequency": 54,
+      "usage": "Noun, e.g., Umkhumbi omkhulu, a big ship.",
+      "phrases": ["umkhumbi omusha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umgwaqo",
+      "english_translation": "road",
+      "frequency": 55,
+      "usage": "Noun, e.g., Umgwaqo omkhulu, a big road.",
+      "phrases": ["umgwaqo omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isitaladi",
+      "english_translation": "street",
+      "frequency": 56,
+      "usage": "Noun, e.g., Isitaladi esihle, a nice street.",
+      "phrases": ["isitaladi esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfula",
+      "english_translation": "river",
+      "frequency": 57,
+      "usage": "Noun, e.g., Umfula omkhulu, a big river.",
+      "phrases": ["umfula omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ulwandle",
+      "english_translation": "sea",
+      "frequency": 58,
+      "usage": "Noun, e.g., Ulwandle olukhulu, a big sea.",
+      "phrases": ["ulwandle oluhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "intaba",
+      "english_translation": "mountain",
+      "frequency": 59,
+      "usage": "Noun, e.g., Intaba enkulu, a big mountain.",
+      "phrases": ["intaba enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isihlahla",
+      "english_translation": "tree",
+      "frequency": 60,
+      "usage": "Noun, e.g., Isihlahla esikhulu, a big tree.",
+      "phrases": ["isihlahla esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imbali",
+      "english_translation": "flower",
+      "frequency": 61,
+      "usage": "Noun, e.g., Imbali enhle, a beautiful flower.",
+      "phrases": ["imbali entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isilwane",
+      "english_translation": "animal",
+      "frequency": 62,
+      "usage": "Noun, e.g., Isilwane esikhulu, a big animal.",
+      "phrases": ["isilwane esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyoni",
+      "english_translation": "bird",
+      "frequency": 63,
+      "usage": "Noun, e.g., Inyoni encane, a small bird.",
+      "phrases": ["inyoni enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inhlanzi",
+      "english_translation": "fish",
+      "frequency": 64,
+      "usage": "Noun, e.g., Inhlanzi enkulu, a big fish.",
+      "phrases": ["inhlanzi entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyoka",
+      "english_translation": "snake",
+      "frequency": 65,
+      "usage": "Noun, e.g., Inyoka enkulu, a big snake.",
+      "phrases": ["inyoka eyingozi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ikati",
+      "english_translation": "cat",
+      "frequency": 66,
+      "usage": "Noun, e.g., Ikati elimnyama, a black cat.",
+      "phrases": ["ikati elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inja",
+      "english_translation": "dog",
+      "frequency": 67,
+      "usage": "Noun, e.g., Inja enkulu, a big dog.",
+      "phrases": ["inja enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuntu",
+      "english_translation": "human",
+      "frequency": 68,
+      "usage": "Noun, e.g., Umuntu omuhle, a good human.",
+      "phrases": ["umuntu omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isibongo",
+      "english_translation": "surname",
+      "frequency": 69,
+      "usage": "Noun, e.g., Isibongo sami, my surname.",
+      "phrases": ["isibongo esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "igama",
+      "english_translation": "name",
+      "frequency": 70,
+      "usage": "Noun, e.g., Igama lami, my name.",
+      "phrases": ["igama elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umngani",
+      "english_translation": "friend",
+      "frequency": 71,
+      "usage": "Noun, e.g., Umngani wami, my friend.",
+      "phrases": ["umngani omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "uthisha",
+      "english_translation": "teacher",
+      "frequency": 72,
+      "usage": "Noun, e.g., Uthisha omuhle, a good teacher.",
+      "phrases": ["uthisha omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfundi",
+      "english_translation": "student",
+      "frequency": 73,
+      "usage": "Noun, e.g., Umfundi omuhle, a good student.",
+      "phrases": ["umfundi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculi",
+      "english_translation": "singer",
+      "frequency": 74,
+      "usage": "Noun, e.g., Umculi omuhle, a good singer.",
+      "phrases": ["umculi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdansi",
+      "english_translation": "dancer",
+      "frequency": 75,
+      "usage": "Noun, e.g., Umdansi omuhle, a good dancer.",
+      "phrases": ["umdansi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculi",
+      "english_translation": "musician",
+      "frequency": 76,
+      "usage": "Noun, e.g., Umculi omuhle, a good musician.",
+      "phrases": ["umculi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umlimi",
+      "english_translation": "farmer",
+      "frequency": 77,
+      "usage": "Noun, e.g., Umlimi omuhle, a good farmer.",
+      "phrases": ["umlimi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umqashi",
+      "english_translation": "employer",
+      "frequency": 78,
+      "usage": "Noun, e.g., Umqashi omuhle, a good employer.",
+      "phrases": ["umqashi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsebenzi",
+      "english_translation": "employee",
+      "frequency": 79,
+      "usage": "Noun, e.g., Umsebenzi omuhle, a good employee.",
+      "phrases": ["umsebenzi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umholi",
+      "english_translation": "leader",
+      "frequency": 80,
+      "usage": "Noun, e.g., Umholi omuhle, a good leader.",
+      "phrases": ["umholi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isifundo",
+      "english_translation": "lesson",
+      "frequency": 81,
+      "usage": "Noun, e.g., Isifundo esihle, a good lesson.",
+      "phrases": ["isifundo esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdlalo",
+      "english_translation": "game",
+      "frequency": 82,
+      "usage": "Noun, e.g., Umdlalo omuhle, a good game.",
+      "phrases": ["umdlalo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculo",
+      "english_translation": "music",
+      "frequency": 83,
+      "usage": "Noun, e.g., Umculo omuhle, good music.",
+      "phrases": ["umculo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdanso",
+      "english_translation": "dance",
+      "frequency": 84,
+      "usage": "Noun, e.g., Umdanso omuhle, a good dance.",
+      "phrases": ["umdanso omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isithombe",
+      "english_translation": "image",
+      "frequency": 85,
+      "usage": "Noun, e.g., Isithombe esihle, a nice image.",
+      "phrases": ["isithombe esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ividiyo",
+      "english_translation": "video",
+      "frequency": 86,
+      "usage": "Noun, e.g., Ividiyo enhle, a good video.",
+      "phrases": ["ividiyo ekhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsindo",
+      "english_translation": "noise",
+      "frequency": 87,
+      "usage": "Noun, e.g., Umsindo omkhulu, a loud noise.",
+      "phrases": ["umsindo omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umoya",
+      "english_translation": "air",
+      "frequency": 88,
+      "usage": "Noun, e.g., Umoya ohlanzekile, clean air.",
+      "phrases": ["umoya omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umhlaba",
+      "english_translation": "earth",
+      "frequency": 89,
+      "usage": "Noun, e.g., Umhlaba omkhulu, a big earth.",
+      "phrases": ["umhlaba omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isibhakabhaka",
+      "english_translation": "sky",
+      "frequency": 90,
+      "usage": "Noun, e.g., Isibhakabhaka esihle, a beautiful sky.",
+      "phrases": ["isibhakabhaka esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ilanga",
+      "english_translation": "sun",
+      "frequency": 91,
+      "usage": "Noun, e.g., Ilanga elishisayo, a hot sun.",
+      "phrases": ["ilanga elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyanga",
+      "english_translation": "moon",
+      "frequency": 92,
+      "usage": "Noun, e.g., Inyanga ekhanyayo, a shining moon.",
+      "phrases": ["inyanga enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inkanyezi",
+      "english_translation": "star",
+      "frequency": 93,
+      "usage": "Noun, e.g., Inkanyezi ekhanyayo, a shining star.",
+      "phrases": ["inkanyezi enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umthunzi",
+      "english_translation": "shadow",
+      "frequency": 94,
+      "usage": "Noun, e.g., Umthunzi omkhulu, a big shadow.",
+      "phrases": ["umthunzi omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imvula",
+      "english_translation": "rain",
+      "frequency": 95,
+      "usage": "Noun, e.g., Imvula enkulu, heavy rain.",
+      "phrases": ["imvula enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umoya",
+      "english_translation": "wind",
+      "frequency": 96,
+      "usage": "Noun, e.g., Umoya onamandla, strong wind.",
+      "phrases": ["umoya omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "iqhwa",
+      "english_translation": "snow",
+      "frequency": 97,
+      "usage": "Noun, e.g., Iqhwa elimhlophe, white snow.",
+      "phrases": ["iqhwa elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umkhenkce",
+      "english_translation": "ice",
+      "frequency": 98,
+      "usage": "Noun, e.g., Umkhenkce obandayo, cold ice.",
+      "phrases": ["umkhenkce omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umlilo",
+      "english_translation": "fire",
+      "frequency": 99,
+      "usage": "Noun, e.g., Umlilo oshisayo, hot fire.",
+      "phrases": ["umlilo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umhlaba",
+      "english_translation": "ground",
+      "frequency": 100,
+      "usage": "Noun, e.g., Umhlaba omkhulu, a big ground.",
+      "phrases": ["umhlaba omuhle"],
+      "synonyms": []
+    },
+    {
+  "translations": [
+    {
+      "isizulu_text": "ukwenza",
+      "english_translation": "to do",
+      "frequency": 101,
+      "usage": "Verb, e.g., Ukwenza umsebenzi, to do work.",
+      "phrases": ["ukwenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthanda",
+      "english_translation": "to like/love",
+      "frequency": 102,
+      "usage": "Verb, e.g., Ukuthanda ukudla, to like food.",
+      "phrases": ["ukuthanda kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubona",
+      "english_translation": "to see",
+      "frequency": 103,
+      "usage": "Verb, e.g., Ukubona abangani, to see friends.",
+      "phrases": ["ukubona kahle"],
+      "synonyms": ["ukubuka"]
+    },
+    {
+      "isizulu_text": "ukuzwa",
+      "english_translation": "to hear/feel",
+      "frequency": 104,
+      "usage": "Verb, e.g., Ukuzwa umculo, to hear music.",
+      "phrases": ["ukuzwa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhuluma",
+      "english_translation": "to speak",
+      "frequency": 105,
+      "usage": "Verb, e.g., Ukukhuluma isiNgisi, to speak English.",
+      "phrases": ["ukukhuluma kancane"],
+      "synonyms": ["ukuthetha"]
+    },
+    {
+      "isizulu_text": "ukufunda",
+      "english_translation": "to read/learn",
+      "frequency": 106,
+      "usage": "Verb, e.g., Ukufunda incwadi, to read a book.",
+      "phrases": ["ukufunda kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubhala",
+      "english_translation": "to write",
+      "frequency": 107,
+      "usage": "Verb, e.g., Ukubhala incwadi, to write a letter.",
+      "phrases": ["ukubhala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudlala",
+      "english_translation": "to play",
+      "frequency": 108,
+      "usage": "Verb, e.g., Ukudlala ngomntwana, to play with a child.",
+      "phrases": ["ukudlala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugijima",
+      "english_translation": "to run",
+      "frequency": 109,
+      "usage": "Verb, e.g., Ukugijima emgwaqweni, to run on the road.",
+      "phrases": ["ukugijima masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhamba",
+      "english_translation": "to walk/go",
+      "frequency": 110,
+      "usage": "Verb, e.g., Ukuhamba esikoleni, to go to school.",
+      "phrases": ["ukuhamba kancane"],
+      "synonyms": ["ukuya"]
+    },
+    {
+      "isizulu_text": "ukufika",
+      "english_translation": "to arrive",
+      "frequency": 111,
+      "usage": "Verb, e.g., Ukufika ekhaya, to arrive home.",
+      "phrases": ["ukufika masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphumula",
+      "english_translation": "to rest",
+      "frequency": 112,
+      "usage": "Verb, e.g., Ukuphumula emsebenzini, to rest from work.",
+      "phrases": ["ukuphumula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulala",
+      "english_translation": "to sleep",
+      "frequency": 113,
+      "usage": "Verb, e.g., Ukulala ebusuku, to sleep at night.",
+      "phrases": ["ukulala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphila",
+      "english_translation": "to live",
+      "frequency": 114,
+      "usage": "Verb, e.g., Ukuphila impilo enhle, to live a good life.",
+      "phrases": ["ukuphila isikhathi eside"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufa",
+      "english_translation": "to die",
+      "frequency": 115,
+      "usage": "Verb, e.g., Ukufa endaweni yempi, to die in a place of war.",
+      "phrases": ["ukufa isikhathi eside"],
+      "synonyms": ["ukushona"]
+    },
+    {
+      "isizulu_text": "ukudlula",
+      "english_translation": "to pass",
+      "frequency": 116,
+      "usage": "Verb, e.g., Ukudlula emgwaqweni, to pass on the road.",
+      "phrases": ["ukudlula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusiza",
+      "english_translation": "to help",
+      "frequency": 117,
+      "usage": "Verb, e.g., Ukusiza omunye umuntu, to help another person.",
+      "phrases": ["ukusiza kakhulu"],
+      "synonyms": ["ukulekelela"]
+    },
+    {
+      "isizulu_text": "ukufuna",
+      "english_translation": "to want",
+      "frequency": 118,
+      "usage": "Verb, e.g., Ukufuna ukudla, to want food.",
+      "phrases": ["ukufuna kakhulu"],
+      "synonyms": ["ukuthanda"]
+    },
+    {
+      "isizulu_text": "ukwazi",
+      "english_translation": "to know",
+      "frequency": 119,
+      "usage": "Verb, e.g., Ukwazi indlela, to know the way.",
+      "phrases": ["ukwazi kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucabanga",
+      "english_translation": "to think",
+      "frequency": 120,
+      "usage": "Verb, e.g., Ukucabanga ngenhlekelele, to think about the disaster.",
+      "phrases": ["ukucabanga kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuqala",
+      "english_translation": "to start",
+      "frequency": 121,
+      "usage": "Verb, e.g., Ukuqala umsebenzi, to start work.",
+      "phrases": ["ukuqala kahle"],
+      "synonyms": ["ukuqalisa"]
+    },
+    {
+      "isizulu_text": "ukuphela",
+      "english_translation": "to finish",
+      "frequency": 122,
+      "usage": "Verb, e.g., Ukuphela kokudla, to finish the food.",
+      "phrases": ["ukuphela masinyane"],
+      "synonyms": ["ukuqeda"]
+    },
+    {
+      "isizulu_text": "ukuthenga",
+      "english_translation": "to buy",
+      "frequency": 123,
+      "usage": "Verb, e.g., Ukuthenga ukudla, to buy food.",
+      "phrases": ["ukuthenga kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudayisa",
+      "english_translation": "to sell",
+      "frequency": 124,
+      "usage": "Verb, e.g., Ukudayisa izimpahla, to sell goods.",
+      "phrases": ["ukudayisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwamukela",
+      "english_translation": "to welcome",
+      "frequency": 125,
+      "usage": "Verb, e.g., Ukwamukela izivakashi, to welcome guests.",
+      "phrases": ["ukwamukela ngenjabulo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhlakanipha",
+      "english_translation": "to be wise",
+      "frequency": 126,
+      "usage": "Verb, e.g., Ukuhlakanipha ezinganeni, to be wise in children.",
+      "phrases": ["ukuhlakanipha kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhumbula",
+      "english_translation": "to remember",
+      "frequency": 127,
+      "usage": "Verb, e.g., Ukukhumbula usuku lwakho, to remember your day.",
+      "phrases": ["ukukhumbula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhohlwa",
+      "english_translation": "to forget",
+      "frequency": 128,
+      "usage": "Verb, e.g., Ukukhohlwa igama, to forget a name.",
+      "phrases": ["ukukhohlwa kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukujabula",
+      "english_translation": "to be happy",
+      "frequency": 129,
+      "usage": "Verb, e.g., Ukujabula ngenjabulo, to be happy with joy.",
+      "phrases": ["ukujabula kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudabuka",
+      "english_translation": "to be sad",
+      "frequency": 130,
+      "usage": "Verb, e.g., Ukudabuka ngenxa yokulahlekelwa, to be sad because of a loss.",
+      "phrases": ["ukudabuka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphaphema",
+      "english_translation": "to fly",
+      "frequency": 131,
+      "usage": "Verb, e.g., Ukuphaphema phezulu, to fly high.",
+      "phrases": ["ukuphaphema masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugwema",
+      "english_translation": "to avoid",
+      "frequency": 132,
+      "usage": "Verb, e.g., Ukugwema ingozi, to avoid danger.",
+      "phrases": ["ukugwema kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulinda",
+      "english_translation": "to wait",
+      "frequency": 133,
+      "usage": "Verb, e.g., Ukulinda umuntu, to wait for a person.",
+      "phrases": ["ukulinda isikhathi eside"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulungisa",
+      "english_translation": "to fix",
+      "frequency": 134,
+      "usage": "Verb, e.g., Ukulungisa imoto, to fix a car.",
+      "phrases": ["ukulungisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucisha",
+      "english_translation": "to turn off",
+      "frequency": 135,
+      "usage": "Verb, e.g., Ukucisha ukukhanya, to turn off the light.",
+      "phrases": ["ukucisha masinyane"],
+      "synonyms": ["ukuvala"]
+    },
+    {
+      "isizulu_text": "ukuvula",
+      "english_translation": "to open",
+      "frequency": 136,
+      "usage": "Verb, e.g., Ukuvula umnyango, to open the door.",
+      "phrases": ["ukuvula kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvala",
+      "english_translation": "to close",
+      "frequency": 137,
+      "usage": "Verb, e.g., Ukuvala iwindi, to close the window.",
+      "phrases": ["ukuvala ngokunemba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphendula",
+      "english_translation": "to answer",
+      "frequency": 138,
+      "usage": "Verb, e.g., Ukuphendula umbuzo, to answer a question.",
+      "phrases": ["ukuphendula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubuza",
+      "english_translation": "to ask",
+      "frequency": 139,
+      "usage": "Verb, e.g., Ukubuza umbuzo, to ask a question.",
+      "phrases": ["ukubuza kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusho",
+      "english_translation": "to say",
+      "frequency": 140,
+      "usage": "Verb, e.g., Ukusho okuthile, to say something.",
+      "phrases": ["ukusho kahle"],
+      "synonyms": ["ukutshela"]
+    },
+    {
+      "isizulu_text": "ukwenza",
+      "english_translation": "to make",
+      "frequency": 141,
+      "usage": "Verb, e.g., Ukwenza itiye, to make tea.",
+      "phrases": ["ukwenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusebenza",
+      "english_translation": "to work",
+      "frequency": 142,
+      "usage": "Verb, e.g., Ukusebenza ngamandla, to work hard.",
+      "phrases": ["ukusebenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusebenzisa",
+      "english_translation": "to use",
+      "frequency": 143,
+      "usage": "Verb, e.g., Ukusebenzisa i-computer, to use a computer.",
+      "phrases": ["ukusebenzisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthola",
+      "english_translation": "to get/find",
+      "frequency": 144,
+      "usage": "Verb, e.g., Ukuthola umsebenzi, to get a job.",
+      "phrases": ["ukuthola kalula"],
+      "synonyms": ["ukuthola"]
+    },
+    {
+      "isizulu_text": "ukulahla",
+      "english_translation": "to throw away",
+      "frequency": 145,
+      "usage": "Verb, e.g., Ukulahla udoti, to throw away rubbish.",
+      "phrases": ["ukulahla kude"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugcina",
+      "english_translation": "to keep",
+      "frequency": 146,
+      "usage": "Verb, e.g., Ukugcina imali, to keep money.",
+      "phrases": ["ukugcina kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucela",
+      "english_translation": "to request",
+      "frequency": 147,
+      "usage": "Verb, e.g., Ukucela usizo, to request help.",
+      "phrases": ["ukucela ngenhlonipho"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvuma",
+      "english_translation": "to agree",
+      "frequency": 148,
+      "usage": "Verb, e.g., Ukuvuma nemicabango, to agree with ideas.",
+      "phrases": ["ukuvuma ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphikisa",
+      "english_translation": "to disagree",
+      "frequency": 149,
+      "usage": "Verb, e.g., Ukuphikisa nemicabango, to disagree with ideas.",
+      "phrases": ["ukuphikisa ngobuqhawe"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuzala",
+      "english_translation": "to give birth",
+      "frequency": 150,
+      "usage": "Verb, e.g., Ukuzala ingane, to give birth to a child.",
+      "phrases": ["ukuzala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukhula",
+      "english_translation": "grow",
+      "frequency": 151,
+      "usage": "Verb, e.g., Ingane iyakhula, the child is growing.",
+      "phrases": ["ukhula masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuguga",
+      "english_translation": "to grow old",
+      "frequency": 152,
+      "usage": "Verb, e.g., Ukuguga ngomonakalo, to grow old with damage.",
+      "phrases": ["ukuguga kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugoba",
+      "english_translation": "to bend",
+      "frequency": 153,
+      "usage": "Verb, e.g., Ukugoba umhlanga, to bend the reed.",
+      "phrases": ["ukugoba kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuloba",
+      "english_translation": "to draw",
+      "frequency": 154,
+      "usage": "Verb, e.g., Ukuloba isithombe, to draw a picture.",
+      "phrases": ["ukuloba kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucula",
+      "english_translation": "to sing",
+      "frequency": 155,
+      "usage": "Verb, e.g., Ukucula ingoma, to sing a song.",
+      "phrases": ["ukucula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudansa",
+      "english_translation": "to dance",
+      "frequency": 156,
+      "usage": "Verb, e.g., Ukudansa ngomculo, to dance to music.",
+      "phrases": ["ukudansa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulingisa",
+      "english_translation": "to act/pretend",
+      "frequency": 157,
+      "usage": "Verb, e.g., Ukulingisa indoda, to act like a man.",
+      "phrases": ["ukulingisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvikela",
+      "english_translation": "to protect",
+      "frequency": 158,
+      "usage": "Verb, e.g., Ukuvikela umndeni, to protect the family.",
+      "phrases": ["ukuvikela ngamandla"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulwa",
+      "english_translation": "to fight",
+      "frequency": 159,
+      "usage": "Verb, e.g., Ukulwa nobutha, to fight with a warrior.",
+      "phrases": ["ukulwa ngamandla"],
+      "synonyms": ["ukupopola"]
+    },
+    {
+      "isizulu_text": "ukubamba",
+      "english_translation": "to catch/hold",
+      "frequency": 160,
+      "usage": "Verb, e.g., Ukubamba inyoka, to catch a snake.",
+      "phrases": ["ukubamba ngamandla"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudedela",
+      "english_translation": "to release",
+      "frequency": 161,
+      "usage": "Verb, e.g., Ukudedela inyoka, to release a snake.",
+      "phrases": ["ukudedela masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukususa",
+      "english_translation": "to remove",
+      "frequency": 162,
+      "usage": "Verb, e.g., Ukususa ingcobo, to remove the lid.",
+      "phrases": ["ukususa kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufaka",
+      "english_translation": "to put in",
+      "frequency": 163,
+      "usage": "Verb, e.g., Ukufaka amaswidi, to put in sweets.",
+      "phrases": ["ukufaka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhipha",
+      "english_translation": "to take out",
+      "frequency": 164,
+      "usage": "Verb, e.g., Ukukhipha imali, to take out money.",
+      "phrases": ["ukukhipha masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugqoka",
+      "english_translation": "to wear",
+      "frequency": 165,
+      "usage": "Verb, e.g., Ukugqoka izingubo, to wear clothes.",
+      "phrases": ["ukugqoka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuqeda",
+      "english_translation": "to finish",
+      "frequency": 166,
+      "usage": "Verb, e.g., Ukuqeda ukudla, to finish food.",
+      "phrases": ["ukuqeda masinyane"],
+      "synonyms": ["ukuphelisa"]
+    },
+    {
+      "isizulu_text": "ukuvuna",
+      "english_translation": "to harvest",
+      "frequency": 167,
+      "usage": "Verb, e.g., Ukuvuna amabele, to harvest sorghum.",
+      "phrases": ["ukuvuna inzalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulima",
+      "english_translation": "to plough",
+      "frequency": 168,
+      "usage": "Verb, e.g., Ukulima umhlaba, to plough the land.",
+      "phrases": ["ukulima kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukutshala",
+      "english_translation": "to plant",
+      "frequency": 169,
+      "usage": "Verb, e.g., Ukutshala imbewu, to plant a seed.",
+      "phrases": ["ukutshala njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvundisa",
+      "english_translation": "to fertilize",
+      "frequency": 170,
+      "usage": "Verb, e.g., Ukuvundisa umhlaba, to fertilize the soil.",
+      "phrases": ["ukuvundisa ngomquba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucima",
+      "english_translation": "to extinguish",
+      "frequency": 171,
+      "usage": "Verb, e.g., Ukucima umlilo, to extinguish a fire.",
+      "phrases": ["ukucima ngamanzi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukushisa",
+      "english_translation": "to burn/be hot",
+      "frequency": 172,
+      "usage": "Verb, e.g., Ukushisa ukudla, to burn food.",
+      "phrases": ["ukushisa kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubanda",
+      "english_translation": "to be cold",
+      "frequency": 173,
+      "usage": "Verb, e.g., Ukubanda emoyeni, to be cold in the air.",
+      "phrases": ["ukubanda kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugodola",
+      "english_translation": "to cool down",
+      "frequency": 174,
+      "usage": "Verb, e.g., Ukugodola itiye, to cool down the tea.",
+      "phrases": ["ukugodola masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufudumala",
+      "english_translation": "to warm up",
+      "frequency": 175,
+      "usage": "Verb, e.g., Ukufudumala ebulazini, to warm up in the blanket.",
+      "phrases": ["ukufudumala kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugcwala",
+      "english_translation": "to be full",
+      "frequency": 176,
+      "usage": "Verb, e.g., Ukugcwala ukudla, to be full of food.",
+      "phrases": ["ukugcwala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulamba",
+      "english_translation": "to be hungry",
+      "frequency": 177,
+      "usage": "Verb, e.g., Ukulamba ngokudla, to be hungry for food.",
+      "phrases": ["ukulamba kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukoma",
+      "english_translation": "to be thirsty",
+      "frequency": 178,
+      "usage": "Verb, e.g., Ukoma ngamanzi, to be thirsty for water.",
+      "phrases": ["ukoma kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphuza",
+      "english_translation": "to drink",
+      "frequency": 179,
+      "usage": "Verb, e.g., Ukuphuza amanzi, to drink water.",
+      "phrases": ["ukuphuza kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudansa",
+      "english_translation": "to dance",
+      "frequency": 180,
+      "usage": "Verb, e.g., Ukudansa ngomculo, to dance to music.",
+      "phrases": ["ukudansa njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugiya",
+      "english_translation": "to dance (traditional)",
+      "frequency": 181,
+      "usage": "Verb, e.g., Ukugiya ngengoma, to dance with a song.",
+      "phrases": ["ukugiya kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhleka",
+      "english_translation": "to laugh",
+      "frequency": 182,
+      "usage": "Verb, e.g., Ukuhleka ngenxa yokujabula, to laugh because of happiness.",
+      "phrases": ["ukuhleka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhala",
+      "english_translation": "to cry",
+      "frequency": 183,
+      "usage": "Verb, e.g., Ukukhala ngenxa yokudabuka, to cry because of sadness.",
+      "phrases": ["ukukhala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukumangala",
+      "english_translation": "to be surprised",
+      "frequency": 184,
+      "usage": "Verb, e.g., Ukumangala ngesimo, to be surprised by the situation.",
+      "phrases": ["ukumangala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwesaba",
+      "english_translation": "to fear",
+      "frequency": 185,
+      "usage": "Verb, e.g., Ukwesaba izulu, to fear the weather.",
+      "phrases": ["ukwesaba kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwethemba",
+      "english_translation": "to trust",
+      "frequency": 186,
+      "usage": "Verb, e.g., Ukwethemba umngani, to trust a friend.",
+      "phrases": ["ukwethemba ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhononda",
+      "english_translation": "to complain",
+      "frequency": 187,
+      "usage": "Verb, e.g., Ukukhononda ngemisebenzi, to complain about work.",
+      "phrases": ["ukukhononda njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuziqhenya",
+      "english_translation": "to be proud",
+      "frequency": 188,
+      "usage": "Verb, e.g., Ukuziqhenya ngempumelelo, to be proud of success.",
+      "phrases": ["ukuziqhenya kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthulela",
+      "english_translation": "to be quiet",
+      "frequency": 189,
+      "usage": "Verb, e.g., Ukuthulela endaweni, to be quiet in a place.",
+      "phrases": ["ukuthulela kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudumaza",
+      "english_translation": "to damage",
+      "frequency": 190,
+      "usage": "Verb, e.g., Ukudumaza into, to damage a thing.",
+      "phrases": ["ukudumaza kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulimaza",
+      "english_translation": "to injure",
+      "frequency": 191,
+      "usage": "Verb, e.g., Ukulimaza umuntu, to injure a person.",
+      "phrases": ["ukulimaza kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwelapha",
+      "english_translation": "to heal",
+      "frequency": 192,
+      "usage": "Verb, e.g., Ukwelapha isilonda, to heal a wound.",
+      "phrases": ["ukwelapha ngokushesha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubhubha",
+      "english_translation": "to be sick",
+      "frequency": 193,
+      "usage": "Verb, e.g., Ukubhubha ngesifo, to be sick with a disease.",
+      "phrases": ["ukubhubha kakhulu"],
+      "synonyms": ["ukugula"]
+    },
+    {
+      "isizulu_text": "ukupholisa",
+      "english_translation": "to cool/heal",
+      "frequency": 194,
+      "usage": "Verb, e.g., Ukupholisa inhliziyo, to cool the heart (to comfort).",
+      "phrases": ["ukupholisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvocavoca",
+      "english_translation": "to practice",
+      "frequency": 195,
+      "usage": "Verb, e.g., Ukuvocavoca umdlalo, to practice a game.",
+      "phrases": ["ukuvocavoca njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufaneleka",
+      "english_translation": "to be suitable",
+      "frequency": 196,
+      "usage": "Verb, e.g., Ukufaneleka esikhundleni, to be suitable for a position.",
+      "phrases": ["ukufaneleka ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwahluka",
+      "english_translation": "to differ",
+      "frequency": 197,
+      "usage": "Verb, e.g., Ukwahluka ngokobuhlanga, to differ by race.",
+      "phrases": ["ukwahluka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufana",
+      "english_translation": "to be similar",
+      "frequency": 198,
+      "usage": "Verb, e.g., Ukufana nobaba, to be similar to father.",
+      "phrases": ["ukufana ngokuphelele"],
+      "synonyms": ["ukufana"]
+    },
+    {
+      "isizulu_text": "ukugwema",
+      "english_translation": "to dodge",
+      "frequency": 199,
+      "usage": "Verb, e.g., Ukugwema intambo, to dodge the rope.",
+      "phrases": ["ukugwema ngobuchule"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuzimela",
+      "english_translation": "to be independent",
+      "frequency": 200,
+      "usage": "Verb, e.g., Ukuzimela ekwenzeni izinto, to be independent in doing things.",
+      "phrases": ["ukuzimela ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "njengoba",
+      "english_translation": "as",
+      "frequency": 1,
+      "usage": "Used to indicate a reason or manner, e.g., Njengoba ufika, as you arrive.",
+      "phrases": ["njengoba nje"],
+      "synonyms": ["ngokunjalo"]
+    },
+    {
+      "isizulu_text": "ngi",
+      "english_translation": "I",
+      "frequency": 2,
+      "usage": "First person singular pronoun, e.g., Ngi hamba, I am walking.",
+      "phrases": ["ngi hamba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "wakhe",
+      "english_translation": "his",
+      "frequency": 3,
+      "usage": "Possessive pronoun, e.g., Umuzi wakhe, his house.",
+      "phrases": ["umuntu wakhe"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthi",
+      "english_translation": "that",
+      "frequency": 4,
+      "usage": "Conjunction or pronoun, e.g., Ngiyazi ukuthi uyafika, I know that you are arriving.",
+      "phrases": ["ukuthi nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "yena",
+      "english_translation": "he",
+      "frequency": 5,
+      "usage": "Third person pronoun, e.g., Yena uyasebenza, he is working.",
+      "phrases": ["yena uqobo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kwaba",
+      "english_translation": "was",
+      "frequency": 6,
+      "usage": "Past tense of to be, e.g., Kwaba kuhle, it was good.",
+      "phrases": ["kwaba njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngoba",
+      "english_translation": "for",
+      "frequency": 7,
+      "usage": "Conjunction indicating reason, e.g., Ngihamba ngoba ngifuna, I am going for I want to.",
+      "phrases": ["ngoba nje"],
+      "synonyms": ["ngokuba"]
+    },
+    {
+      "isizulu_text": "ku",
+      "english_translation": "on",
+      "frequency": 8,
+      "usage": "Preposition, e.g., Ku mesa, on the table.",
+      "phrases": ["ku noma"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kukhona",
+      "english_translation": "are",
+      "frequency": 9,
+      "usage": "Existential verb, e.g., Kukhona abantu, there are people.",
+      "phrases": ["kukhona okunye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "nge",
+      "english_translation": "with",
+      "frequency": 10,
+      "usage": "Preposition, e.g., Nge peni, with a pen.",
+      "phrases": ["nge nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "uma",
+      "english_translation": "when",
+      "frequency": 11,
+      "usage": "Conjunction for time, e.g., Uma ufika, when you arrive.",
+      "phrases": ["uma nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kanye",
+      "english_translation": "once",
+      "frequency": 12,
+      "usage": "Adverb, e.g., Ngabona kanye, I saw once.",
+      "phrases": ["kanye nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "lapho",
+      "english_translation": "where",
+      "frequency": 13,
+      "usage": "Adverb or conjunction, e.g., Lapho uhlala khona, where you live.",
+      "phrases": ["lapho kanye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngu",
+      "english_translation": "is",
+      "frequency": 14,
+      "usage": "Copulative, e.g., Ngu muntu, it is a person.",
+      "phrases": ["ngu lo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "wena",
+      "english_translation": "you",
+      "frequency": 15,
+      "usage": "Second person pronoun, e.g., Wena uyahamba, you are walking.",
+      "phrases": ["wena uqobo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "futhi",
+      "english_translation": "and",
+      "frequency": 16,
+      "usage": "Conjunction, e.g., Ngiyabona futhi ngiyathanda, I see and I like.",
+      "phrases": ["futhi nje"],
+      "synonyms": ["kwa"]
+    },
+    {
+      "isizulu_text": "kwa",
+      "english_translation": "at",
+      "frequency": 17,
+      "usage": "Preposition, e.g., Kwa Zulu, at Zululand.",
+      "phrases": ["kwa nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngesikhathi",
+      "english_translation": "during",
+      "frequency": 18,
+      "usage": "Preposition, e.g., Ngesikhathi sokudla, during meal time.",
+      "phrases": ["ngesikhathi esinye"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngemuva",
+      "english_translation": "after",
+      "frequency": 19,
+      "usage": "Preposition, e.g., Ngemuva kwesikole, after school.",
+      "phrases": ["ngemuva kwalokho"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "phakathi",
+      "english_translation": "between",
+      "frequency": 20,
+      "usage": "Preposition, e.g., Phakathi kwabantu, between people.",
+      "phrases": ["phakathi nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuba",
+      "english_translation": "to be",
+      "frequency": 21,
+      "usage": "Infinitive verb, e.g., Ukuba umuntu, to be a person.",
+      "phrases": ["ukuba nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngaphambi",
+      "english_translation": "before",
+      "frequency": 22,
+      "usage": "Preposition, e.g., Ngaphambi kwesikole, before school.",
+      "phrases": ["ngaphambi kokuthi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "noma",
+      "english_translation": "or",
+      "frequency": 23,
+      "usage": "Conjunction, e.g., Noma uyafika, or you arrive.",
+      "phrases": ["noma kunjalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "kufanele",
+      "english_translation": "must",
+      "frequency": 24,
+      "usage": "Modal verb, e.g., Kufanele uhambe, you must go.",
+      "phrases": ["kufanele nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ngani",
+      "english_translation": "why",
+      "frequency": 25,
+      "usage": "Interrogative, e.g., Ufuna ngani, why do you want?",
+      "phrases": ["ngani nje"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuntu",
+      "english_translation": "person",
+      "frequency": 26,
+      "usage": "Noun, e.g., Umuntu omuhle, a good person.",
+      "phrases": ["umuntu omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "abantu",
+      "english_translation": "people",
+      "frequency": 27,
+      "usage": "Noun, e.g., Abantu abaningi, many people.",
+      "phrases": ["abantu abaningi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfana",
+      "english_translation": "boy",
+      "frequency": 28,
+      "usage": "Noun, e.g., Umfana omncane, a small boy.",
+      "phrases": ["umfana omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "intombazane",
+      "english_translation": "girl",
+      "frequency": 29,
+      "usage": "Noun, e.g., Intombazane encane, a small girl.",
+      "phrases": ["intombazane enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umama",
+      "english_translation": "mother",
+      "frequency": 30,
+      "usage": "Noun, e.g., Umama wami, my mother.",
+      "phrases": ["umama omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ubaba",
+      "english_translation": "father",
+      "frequency": 31,
+      "usage": "Noun, e.g., Ubaba wami, my father.",
+      "phrases": ["ubaba omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umntwana",
+      "english_translation": "child",
+      "frequency": 32,
+      "usage": "Noun, e.g., Umntwana omncane, a small child.",
+      "phrases": ["umntwana omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuzi",
+      "english_translation": "house",
+      "frequency": 33,
+      "usage": "Noun, e.g., Umuzi omkhulu, a big house.",
+      "phrases": ["umuzi omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isikole",
+      "english_translation": "school",
+      "frequency": 34,
+      "usage": "Noun, e.g., Isikole esikhulu, a big school.",
+      "phrases": ["isikole esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsebenzi",
+      "english_translation": "work",
+      "frequency": 35,
+      "usage": "Noun, e.g., Umsebenzi omuhle, good work.",
+      "phrases": ["umsebenzi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imali",
+      "english_translation": "money",
+      "frequency": 36,
+      "usage": "Noun, e.g., Imali eningi, a lot of money.",
+      "phrases": ["imali encane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isikhathi",
+      "english_translation": "time",
+      "frequency": 37,
+      "usage": "Noun, e.g., Isikhathi esiningi, a lot of time.",
+      "phrases": ["isikhathi esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "usuku",
+      "english_translation": "day",
+      "frequency": 38,
+      "usage": "Noun, e.g., Usuku oluhle, a good day.",
+      "phrases": ["usuku lonke"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyanga",
+      "english_translation": "month",
+      "frequency": 39,
+      "usage": "Noun, e.g., Inyanga eyodwa, one month.",
+      "phrases": ["inyanga entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umnyaka",
+      "english_translation": "year",
+      "frequency": 40,
+      "usage": "Noun, e.g., Umnyaka omusha, a new year.",
+      "phrases": ["umnyaka omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudla",
+      "english_translation": "food",
+      "frequency": 41,
+      "usage": "Noun, e.g., Ukudla okumnandi, delicious food.",
+      "phrases": ["ukudla kwasekhaya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "amanzi",
+      "english_translation": "water",
+      "frequency": 42,
+      "usage": "Noun, e.g., Amanzi ahlanzekile, clean water.",
+      "phrases": ["amanzi abandayo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isihlalo",
+      "english_translation": "chair",
+      "frequency": 43,
+      "usage": "Noun, e.g., Isihlalo esihle, a nice chair.",
+      "phrases": ["isihlalo esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "itafula",
+      "english_translation": "table",
+      "frequency": 44,
+      "usage": "Noun, e.g., Itafula elikhulu, a big table.",
+      "phrases": ["itafula elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "incwadi",
+      "english_translation": "book",
+      "frequency": 45,
+      "usage": "Noun, e.g., Incwadi enhle, a good book.",
+      "phrases": ["incwadi entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ipeni",
+      "english_translation": "pen",
+      "frequency": 46,
+      "usage": "Noun, e.g., Ipeni elimnyama, a black pen.",
+      "phrases": ["ipeni elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "iphepha",
+      "english_translation": "paper",
+      "frequency": 47,
+      "usage": "Noun, e.g., Iphepha elihlanzekile, clean paper.",
+      "phrases": ["iphepha elikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isithombe",
+      "english_translation": "picture",
+      "frequency": 48,
+      "usage": "Noun, e.g., Isithombe esihle, a nice picture.",
+      "phrases": ["isithombe esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umshini",
+      "english_translation": "machine",
+      "frequency": 49,
+      "usage": "Noun, e.g., Umshini omkhulu, a big machine.",
+      "phrases": ["umshini omusha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imoto",
+      "english_translation": "car",
+      "frequency": 50,
+      "usage": "Noun, e.g., Imoto entsha, a new car.",
+      "phrases": ["imoto enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ibhasi",
+      "english_translation": "bus",
+      "frequency": 51,
+      "usage": "Noun, e.g., Ibhasi elikhulu, a big bus.",
+      "phrases": ["ibhasi elisha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isitimela",
+      "english_translation": "train",
+      "frequency": 52,
+      "usage": "Noun, e.g., Isitimela esisheshayo, a fast train.",
+      "phrases": ["isitimela esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "indiza",
+      "english_translation": "airplane",
+      "frequency": 53,
+      "usage": "Noun, e.g., Indiza entsha, a new airplane.",
+      "phrases": ["indiza ekhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umkhumbi",
+      "english_translation": "ship",
+      "frequency": 54,
+      "usage": "Noun, e.g., Umkhumbi omkhulu, a big ship.",
+      "phrases": ["umkhumbi omusha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umgwaqo",
+      "english_translation": "road",
+      "frequency": 55,
+      "usage": "Noun, e.g., Umgwaqo omkhulu, a big road.",
+      "phrases": ["umgwaqo omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isitaladi",
+      "english_translation": "street",
+      "frequency": 56,
+      "usage": "Noun, e.g., Isitaladi esihle, a nice street.",
+      "phrases": ["isitaladi esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfula",
+      "english_translation": "river",
+      "frequency": 57,
+      "usage": "Noun, e.g., Umfula omkhulu, a big river.",
+      "phrases": ["umfula omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ulwandle",
+      "english_translation": "sea",
+      "frequency": 58,
+      "usage": "Noun, e.g., Ulwandle olukhulu, a big sea.",
+      "phrases": ["ulwandle oluhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "intaba",
+      "english_translation": "mountain",
+      "frequency": 59,
+      "usage": "Noun, e.g., Intaba enkulu, a big mountain.",
+      "phrases": ["intaba enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isihlahla",
+      "english_translation": "tree",
+      "frequency": 60,
+      "usage": "Noun, e.g., Isihlahla esikhulu, a big tree.",
+      "phrases": ["isihlahla esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imbali",
+      "english_translation": "flower",
+      "frequency": 61,
+      "usage": "Noun, e.g., Imbali enhle, a beautiful flower.",
+      "phrases": ["imbali entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isilwane",
+      "english_translation": "animal",
+      "frequency": 62,
+      "usage": "Noun, e.g., Isilwane esikhulu, a big animal.",
+      "phrases": ["isilwane esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyoni",
+      "english_translation": "bird",
+      "frequency": 63,
+      "usage": "Noun, e.g., Inyoni encane, a small bird.",
+      "phrases": ["inyoni enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inhlanzi",
+      "english_translation": "fish",
+      "frequency": 64,
+      "usage": "Noun, e.g., Inhlanzi enkulu, a big fish.",
+      "phrases": ["inhlanzi entsha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyoka",
+      "english_translation": "snake",
+      "frequency": 65,
+      "usage": "Noun, e.g., Inyoka enkulu, a big snake.",
+      "phrases": ["inyoka eyingozi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ikati",
+      "english_translation": "cat",
+      "frequency": 66,
+      "usage": "Noun, e.g., Ikati elimnyama, a black cat.",
+      "phrases": ["ikati elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inja",
+      "english_translation": "dog",
+      "frequency": 67,
+      "usage": "Noun, e.g., Inja enkulu, a big dog.",
+      "phrases": ["inja enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umuntu",
+      "english_translation": "human",
+      "frequency": 68,
+      "usage": "Noun, e.g., Umuntu omuhle, a good human.",
+      "phrases": ["umuntu omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isibongo",
+      "english_translation": "surname",
+      "frequency": 69,
+      "usage": "Noun, e.g., Isibongo sami, my surname.",
+      "phrases": ["isibongo esihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "igama",
+      "english_translation": "name",
+      "frequency": 70,
+      "usage": "Noun, e.g., Igama lami, my name.",
+      "phrases": ["igama elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umngani",
+      "english_translation": "friend",
+      "frequency": 71,
+      "usage": "Noun, e.g., Umngani wami, my friend.",
+      "phrases": ["umngani omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "uthisha",
+      "english_translation": "teacher",
+      "frequency": 72,
+      "usage": "Noun, e.g., Uthisha omuhle, a good teacher.",
+      "phrases": ["uthisha omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umfundi",
+      "english_translation": "student",
+      "frequency": 73,
+      "usage": "Noun, e.g., Umfundi omuhle, a good student.",
+      "phrases": ["umfundi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculi",
+      "english_translation": "singer",
+      "frequency": 74,
+      "usage": "Noun, e.g., Umculi omuhle, a good singer.",
+      "phrases": ["umculi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdansi",
+      "english_translation": "dancer",
+      "frequency": 75,
+      "usage": "Noun, e.g., Umdansi omuhle, a good dancer.",
+      "phrases": ["umdansi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculi",
+      "english_translation": "musician",
+      "frequency": 76,
+      "usage": "Noun, e.g., Umculi omuhle, a good musician.",
+      "phrases": ["umculi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umlimi",
+      "english_translation": "farmer",
+      "frequency": 77,
+      "usage": "Noun, e.g., Umlimi omuhle, a good farmer.",
+      "phrases": ["umlimi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umqashi",
+      "english_translation": "employer",
+      "frequency": 78,
+      "usage": "Noun, e.g., Umqashi omuhle, a good employer.",
+      "phrases": ["umqashi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsebenzi",
+      "english_translation": "employee",
+      "frequency": 79,
+      "usage": "Noun, e.g., Umsebenzi omuhle, a good employee.",
+      "phrases": ["umsebenzi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umholi",
+      "english_translation": "leader",
+      "frequency": 80,
+      "usage": "Noun, e.g., Umholi omuhle, a good leader.",
+      "phrases": ["umholi omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isifundo",
+      "english_translation": "lesson",
+      "frequency": 81,
+      "usage": "Noun, e.g., Isifundo esihle, a good lesson.",
+      "phrases": ["isifundo esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdlalo",
+      "english_translation": "game",
+      "frequency": 82,
+      "usage": "Noun, e.g., Umdlalo omuhle, a good game.",
+      "phrases": ["umdlalo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umculo",
+      "english_translation": "music",
+      "frequency": 83,
+      "usage": "Noun, e.g., Umculo omuhle, good music.",
+      "phrases": ["umculo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umdanso",
+      "english_translation": "dance",
+      "frequency": 84,
+      "usage": "Noun, e.g., Umdanso omuhle, a good dance.",
+      "phrases": ["umdanso omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isithombe",
+      "english_translation": "image",
+      "frequency": 85,
+      "usage": "Noun, e.g., Isithombe esihle, a nice image.",
+      "phrases": ["isithombe esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ividiyo",
+      "english_translation": "video",
+      "frequency": 86,
+      "usage": "Noun, e.g., Ividiyo enhle, a good video.",
+      "phrases": ["ividiyo ekhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umsindo",
+      "english_translation": "noise",
+      "frequency": 87,
+      "usage": "Noun, e.g., Umsindo omkhulu, a loud noise.",
+      "phrases": ["umsindo omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umoya",
+      "english_translation": "air",
+      "frequency": 88,
+      "usage": "Noun, e.g., Umoya ohlanzekile, clean air.",
+      "phrases": ["umoya omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umhlaba",
+      "english_translation": "earth",
+      "frequency": 89,
+      "usage": "Noun, e.g., Umhlaba omkhulu, a big earth.",
+      "phrases": ["umhlaba omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "isibhakabhaka",
+      "english_translation": "sky",
+      "frequency": 90,
+      "usage": "Noun, e.g., Isibhakabhaka esihle, a beautiful sky.",
+      "phrases": ["isibhakabhaka esikhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ilanga",
+      "english_translation": "sun",
+      "frequency": 91,
+      "usage": "Noun, e.g., Ilanga elishisayo, a hot sun.",
+      "phrases": ["ilanga elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inyanga",
+      "english_translation": "moon",
+      "frequency": 92,
+      "usage": "Noun, e.g., Inyanga ekhanyayo, a shining moon.",
+      "phrases": ["inyanga enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "inkanyezi",
+      "english_translation": "star",
+      "frequency": 93,
+      "usage": "Noun, e.g., Inkanyezi ekhanyayo, a shining star.",
+      "phrases": ["inkanyezi enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umthunzi",
+      "english_translation": "shadow",
+      "frequency": 94,
+      "usage": "Noun, e.g., Umthunzi omkhulu, a big shadow.",
+      "phrases": ["umthunzi omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "imvula",
+      "english_translation": "rain",
+      "frequency": 95,
+      "usage": "Noun, e.g., Imvula enkulu, heavy rain.",
+      "phrases": ["imvula enhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umoya",
+      "english_translation": "wind",
+      "frequency": 96,
+      "usage": "Noun, e.g., Umoya onamandla, strong wind.",
+      "phrases": ["umoya omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "iqhwa",
+      "english_translation": "snow",
+      "frequency": 97,
+      "usage": "Noun, e.g., Iqhwa elimhlophe, white snow.",
+      "phrases": ["iqhwa elihle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umkhenkce",
+      "english_translation": "ice",
+      "frequency": 98,
+      "usage": "Noun, e.g., Umkhenkce obandayo, cold ice.",
+      "phrases": ["umkhenkce omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umlilo",
+      "english_translation": "fire",
+      "frequency": 99,
+      "usage": "Noun, e.g., Umlilo oshisayo, hot fire.",
+      "phrases": ["umlilo omkhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "umhlaba",
+      "english_translation": "ground",
+      "frequency": 100,
+      "usage": "Noun, e.g., Umhlaba omkhulu, a big ground.",
+      "phrases": ["umhlaba omuhle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwenza",
+      "english_translation": "to do",
+      "frequency": 101,
+      "usage": "Verb, e.g., Ukwenza umsebenzi, to do work.",
+      "phrases": ["ukwenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthanda",
+      "english_translation": "to like/love",
+      "frequency": 102,
+      "usage": "Verb, e.g., Ukuthanda ukudla, to like food.",
+      "phrases": ["ukuthanda kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubona",
+      "english_translation": "to see",
+      "frequency": 103,
+      "usage": "Verb, e.g., Ukubona abangani, to see friends.",
+      "phrases": ["ukubona kahle"],
+      "synonyms": ["ukubuka"]
+    },
+    {
+      "isizulu_text": "ukuzwa",
+      "english_translation": "to hear/feel",
+      "frequency": 104,
+      "usage": "Verb, e.g., Ukuzwa umculo, to hear music.",
+      "phrases": ["ukuzwa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhuluma",
+      "english_translation": "to speak",
+      "frequency": 105,
+      "usage": "Verb, e.g., Ukukhuluma isiNgisi, to speak English.",
+      "phrases": ["ukukhuluma kancane"],
+      "synonyms": ["ukuthetha"]
+    },
+    {
+      "isizulu_text": "ukufunda",
+      "english_translation": "to read/learn",
+      "frequency": 106,
+      "usage": "Verb, e.g., Ukufunda incwadi, to read a book.",
+      "phrases": ["ukufunda kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubhala",
+      "english_translation": "to write",
+      "frequency": 107,
+      "usage": "Verb, e.g., Ukubhala incwadi, to write a letter.",
+      "phrases": ["ukubhala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudlala",
+      "english_translation": "to play",
+      "frequency": 108,
+      "usage": "Verb, e.g., Ukudlala ngomntwana, to play with a child.",
+      "phrases": ["ukudlala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugijima",
+      "english_translation": "to run",
+      "frequency": 109,
+      "usage": "Verb, e.g., Ukugijima emgwaqweni, to run on the road.",
+      "phrases": ["ukugijima masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhamba",
+      "english_translation": "to walk/go",
+      "frequency": 110,
+      "usage": "Verb, e.g., Ukuhamba esikoleni, to go to school.",
+      "phrases": ["ukuhamba kancane"],
+      "synonyms": ["ukuya"]
+    },
+    {
+      "isizulu_text": "ukufika",
+      "english_translation": "to arrive",
+      "frequency": 111,
+      "usage": "Verb, e.g., Ukufika ekhaya, to arrive home.",
+      "phrases": ["ukufika masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphumula",
+      "english_translation": "to rest",
+      "frequency": 112,
+      "usage": "Verb, e.g., Ukuphumula emsebenzini, to rest from work.",
+      "phrases": ["ukuphumula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulala",
+      "english_translation": "to sleep",
+      "frequency": 113,
+      "usage": "Verb, e.g., Ukulala ebusuku, to sleep at night.",
+      "phrases": ["ukulala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphila",
+      "english_translation": "to live",
+      "frequency": 114,
+      "usage": "Verb, e.g., Ukuphila impilo enhle, to live a good life.",
+      "phrases": ["ukuphila isikhathi eside"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufa",
+      "english_translation": "to die",
+      "frequency": 115,
+      "usage": "Verb, e.g., Ukufa endaweni yempi, to die in a place of war.",
+      "phrases": ["ukufa isikhathi eside"],
+      "synonyms": ["ukushona"]
+    },
+    {
+      "isizulu_text": "ukudlula",
+      "english_translation": "to pass",
+      "frequency": 116,
+      "usage": "Verb, e.g., Ukudlula emgwaqweni, to pass on the road.",
+      "phrases": ["ukudlula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusiza",
+      "english_translation": "to help",
+      "frequency": 117,
+      "usage": "Verb, e.g., Ukusiza omunye umuntu, to help another person.",
+      "phrases": ["ukusiza kakhulu"],
+      "synonyms": ["ukulekelela"]
+    },
+    {
+      "isizulu_text": "ukufuna",
+      "english_translation": "to want",
+      "frequency": 118,
+      "usage": "Verb, e.g., Ukufuna ukudla, to want food.",
+      "phrases": ["ukufuna kakhulu"],
+      "synonyms": ["ukuthanda"]
+    },
+    {
+      "isizulu_text": "ukwazi",
+      "english_translation": "to know",
+      "frequency": 119,
+      "usage": "Verb, e.g., Ukwazi indlela, to know the way.",
+      "phrases": ["ukwazi kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucabanga",
+      "english_translation": "to think",
+      "frequency": 120,
+      "usage": "Verb, e.g., Ukucabanga ngenhlekelele, to think about the disaster.",
+      "phrases": ["ukucabanga kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuqala",
+      "english_translation": "to start",
+      "frequency": 121,
+      "usage": "Verb, e.g., Ukuqala umsebenzi, to start work.",
+      "phrases": ["ukuqala kahle"],
+      "synonyms": ["ukuqalisa"]
+    },
+    {
+      "isizulu_text": "ukuphela",
+      "english_translation": "to finish",
+      "frequency": 122,
+      "usage": "Verb, e.g., Ukuphela kokudla, to finish the food.",
+      "phrases": ["ukuphela masinyane"],
+      "synonyms": ["ukuqeda"]
+    },
+    {
+      "isizulu_text": "ukuthenga",
+      "english_translation": "to buy",
+      "frequency": 123,
+      "usage": "Verb, e.g., Ukuthenga ukudla, to buy food.",
+      "phrases": ["ukuthenga kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudayisa",
+      "english_translation": "to sell",
+      "frequency": 124,
+      "usage": "Verb, e.g., Ukudayisa izimpahla, to sell goods.",
+      "phrases": ["ukudayisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwamukela",
+      "english_translation": "to welcome",
+      "frequency": 125,
+      "usage": "Verb, e.g., Ukwamukela izivakashi, to welcome guests.",
+      "phrases": ["ukwamukela ngenjabulo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhlakanipha",
+      "english_translation": "to be wise",
+      "frequency": 126,
+      "usage": "Verb, e.g., Ukuhlakanipha ezinganeni, to be wise in children.",
+      "phrases": ["ukuhlakanipha kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhumbula",
+      "english_translation": "to remember",
+      "frequency": 127,
+      "usage": "Verb, e.g., Ukukhumbula usuku lwakho, to remember your day.",
+      "phrases": ["ukukhumbula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhohlwa",
+      "english_translation": "to forget",
+      "frequency": 128,
+      "usage": "Verb, e.g., Ukukhohlwa igama, to forget a name.",
+      "phrases": ["ukukhohlwa kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukujabula",
+      "english_translation": "to be happy",
+      "frequency": 129,
+      "usage": "Verb, e.g., Ukujabula ngenjabulo, to be happy with joy.",
+      "phrases": ["ukujabula kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudabuka",
+      "english_translation": "to be sad",
+      "frequency": 130,
+      "usage": "Verb, e.g., Ukudabuka ngenxa yokulahlekelwa, to be sad because of a loss.",
+      "phrases": ["ukudabuka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphaphema",
+      "english_translation": "to fly",
+      "frequency": 131,
+      "usage": "Verb, e.g., Ukuphaphema phezulu, to fly high.",
+      "phrases": ["ukuphaphema masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugwema",
+      "english_translation": "to avoid",
+      "frequency": 132,
+      "usage": "Verb, e.g., Ukugwema ingozi, to avoid danger.",
+      "phrases": ["ukugwema kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulinda",
+      "english_translation": "to wait",
+      "frequency": 133,
+      "usage": "Verb, e.g., Ukulinda umuntu, to wait for a person.",
+      "phrases": ["ukulinda isikhathi eside"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulungisa",
+      "english_translation": "to fix",
+      "frequency": 134,
+      "usage": "Verb, e.g., Ukulungisa imoto, to fix a car.",
+      "phrases": ["ukulungisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucisha",
+      "english_translation": "to turn off",
+      "frequency": 135,
+      "usage": "Verb, e.g., Ukucisha ukukhanya, to turn off the light.",
+      "phrases": ["ukucisha masinyane"],
+      "synonyms": ["ukuvala"]
+    },
+    {
+      "isizulu_text": "ukuvula",
+      "english_translation": "to open",
+      "frequency": 136,
+      "usage": "Verb, e.g., Ukuvula umnyango, to open the door.",
+      "phrases": ["ukuvula kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvala",
+      "english_translation": "to close",
+      "frequency": 137,
+      "usage": "Verb, e.g., Ukuvala iwindi, to close the window.",
+      "phrases": ["ukuvala ngokunemba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphendula",
+      "english_translation": "to answer",
+      "frequency": 138,
+      "usage": "Verb, e.g., Ukuphendula umbuzo, to answer a question.",
+      "phrases": ["ukuphendula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubuza",
+      "english_translation": "to ask",
+      "frequency": 139,
+      "usage": "Verb, e.g., Ukubuza umbuzo, to ask a question.",
+      "phrases": ["ukubuza kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusho",
+      "english_translation": "to say",
+      "frequency": 140,
+      "usage": "Verb, e.g., Ukusho okuthile, to say something.",
+      "phrases": ["ukusho kahle"],
+      "synonyms": ["ukutshela"]
+    },
+    {
+      "isizulu_text": "ukwenza",
+      "english_translation": "to make",
+      "frequency": 141,
+      "usage": "Verb, e.g., Ukwenza itiye, to make tea.",
+      "phrases": ["ukwenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusebenza",
+      "english_translation": "to work",
+      "frequency": 142,
+      "usage": "Verb, e.g., Ukusebenza ngamandla, to work hard.",
+      "phrases": ["ukusebenza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusebenzisa",
+      "english_translation": "to use",
+      "frequency": 143,
+      "usage": "Verb, e.g., Ukusebenzisa i-computer, to use a computer.",
+      "phrases": ["ukusebenzisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthola",
+      "english_translation": "to get/find",
+      "frequency": 144,
+      "usage": "Verb, e.g., Ukuthola umsebenzi, to get a job.",
+      "phrases": ["ukuthola kalula"],
+      "synonyms": ["ukuthola"]
+    },
+    {
+      "isizulu_text": "ukulahla",
+      "english_translation": "to throw away",
+      "frequency": 145,
+      "usage": "Verb, e.g., Ukulahla udoti, to throw away rubbish.",
+      "phrases": ["ukulahla kude"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugcina",
+      "english_translation": "to keep",
+      "frequency": 146,
+      "usage": "Verb, e.g., Ukugcina imali, to keep money.",
+      "phrases": ["ukugcina kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucela",
+      "english_translation": "to request",
+      "frequency": 147,
+      "usage": "Verb, e.g., Ukucela usizo, to request help.",
+      "phrases": ["ukucela ngenhlonipho"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvuma",
+      "english_translation": "to agree",
+      "frequency": 148,
+      "usage": "Verb, e.g., Ukuvuma nemicabango, to agree with ideas.",
+      "phrases": ["ukuvuma ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphikisa",
+      "english_translation": "to disagree",
+      "frequency": 149,
+      "usage": "Verb, e.g., Ukuphikisa nemicabango, to disagree with ideas.",
+      "phrases": ["ukuphikisa ngobuqhawe"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuzala",
+      "english_translation": "to give birth",
+      "frequency": 150,
+      "usage": "Verb, e.g., Ukuzala ingane, to give birth to a child.",
+      "phrases": ["ukuzala kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukhula",
+      "english_translation": "grow",
+      "frequency": 151,
+      "usage": "Verb, e.g., Ingane iyakhula, the child is growing.",
+      "phrases": ["ukhula masinya"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuguga",
+      "english_translation": "to grow old",
+      "frequency": 152,
+      "usage": "Verb, e.g., Ukuguga ngomonakalo, to grow old with damage.",
+      "phrases": ["ukuguga kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugoba",
+      "english_translation": "to bend",
+      "frequency": 153,
+      "usage": "Verb, e.g., Ukugoba umhlanga, to bend the reed.",
+      "phrases": ["ukugoba kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuloba",
+      "english_translation": "to draw",
+      "frequency": 154,
+      "usage": "Verb, e.g., Ukuloba isithombe, to draw a picture.",
+      "phrases": ["ukuloba kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucula",
+      "english_translation": "to sing",
+      "frequency": 155,
+      "usage": "Verb, e.g., Ukucula ingoma, to sing a song.",
+      "phrases": ["ukucula kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudansa",
+      "english_translation": "to dance",
+      "frequency": 156,
+      "usage": "Verb, e.g., Ukudansa ngomculo, to dance to music.",
+      "phrases": ["ukudansa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulingisa",
+      "english_translation": "to act/pretend",
+      "frequency": 157,
+      "usage": "Verb, e.g., Ukulingisa indoda, to act like a man.",
+      "phrases": ["ukulingisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvikela",
+      "english_translation": "to protect",
+      "frequency": 158,
+      "usage": "Verb, e.g., Ukuvikela umndeni, to protect the family.",
+      "phrases": ["ukuvikela ngamandla"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulwa",
+      "english_translation": "to fight",
+      "frequency": 159,
+      "usage": "Verb, e.g., Ukulwa nobutha, to fight with a warrior.",
+      "phrases": ["ukulwa ngamandla"],
+      "synonyms": ["ukupopola"]
+    },
+    {
+      "isizulu_text": "ukubamba",
+      "english_translation": "to catch/hold",
+      "frequency": 160,
+      "usage": "Verb, e.g., Ukubamba inyoka, to catch a snake.",
+      "phrases": ["ukubamba ngamandla"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudedela",
+      "english_translation": "to release",
+      "frequency": 161,
+      "usage": "Verb, e.g., Ukudedela inyoka, to release a snake.",
+      "phrases": ["ukudedela masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukususa",
+      "english_translation": "to remove",
+      "frequency": 162,
+      "usage": "Verb, e.g., Ukususa ingcobo, to remove the lid.",
+      "phrases": ["ukususa kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufaka",
+      "english_translation": "to put in",
+      "frequency": 163,
+      "usage": "Verb, e.g., Ukufaka amaswidi, to put in sweets.",
+      "phrases": ["ukufaka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhipha",
+      "english_translation": "to take out",
+      "frequency": 164,
+      "usage": "Verb, e.g., Ukukhipha imali, to take out money.",
+      "phrases": ["ukukhipha masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugqoka",
+      "english_translation": "to wear",
+      "frequency": 165,
+      "usage": "Verb, e.g., Ukugqoka izingubo, to wear clothes.",
+      "phrases": ["ukugqoka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuqeda",
+      "english_translation": "to finish",
+      "frequency": 166,
+      "usage": "Verb, e.g., Ukuqeda ukudla, to finish food.",
+      "phrases": ["ukuqeda masinyane"],
+      "synonyms": ["ukuphelisa"]
+    },
+    {
+      "isizulu_text": "ukuvuna",
+      "english_translation": "to harvest",
+      "frequency": 167,
+      "usage": "Verb, e.g., Ukuvuna amabele, to harvest sorghum.",
+      "phrases": ["ukuvuna inzalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulima",
+      "english_translation": "to plough",
+      "frequency": 168,
+      "usage": "Verb, e.g., Ukulima umhlaba, to plough the land.",
+      "phrases": ["ukulima kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukutshala",
+      "english_translation": "to plant",
+      "frequency": 169,
+      "usage": "Verb, e.g., Ukutshala imbewu, to plant a seed.",
+      "phrases": ["ukutshala njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvundisa",
+      "english_translation": "to fertilize",
+      "frequency": 170,
+      "usage": "Verb, e.g., Ukuvundisa umhlaba, to fertilize the soil.",
+      "phrases": ["ukuvundisa ngomquba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukucima",
+      "english_translation": "to extinguish",
+      "frequency": 171,
+      "usage": "Verb, e.g., Ukucima umlilo, to extinguish a fire.",
+      "phrases": ["ukucima ngamanzi"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukushisa",
+      "english_translation": "to burn/be hot",
+      "frequency": 172,
+      "usage": "Verb, e.g., Ukushisa ukudla, to burn food.",
+      "phrases": ["ukushisa kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubanda",
+      "english_translation": "to be cold",
+      "frequency": 173,
+      "usage": "Verb, e.g., Ukubanda emoyeni, to be cold in the air.",
+      "phrases": ["ukubanda kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugodola",
+      "english_translation": "to cool down",
+      "frequency": 174,
+      "usage": "Verb, e.g., Ukugodola itiye, to cool down the tea.",
+      "phrases": ["ukugodola masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufudumala",
+      "english_translation": "to warm up",
+      "frequency": 175,
+      "usage": "Verb, e.g., Ukufudumala ebulazini, to warm up in the blanket.",
+      "phrases": ["ukufudumala kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugcwala",
+      "english_translation": "to be full",
+      "frequency": 176,
+      "usage": "Verb, e.g., Ukugcwala ukudla, to be full of food.",
+      "phrases": ["ukugcwala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulamba",
+      "english_translation": "to be hungry",
+      "frequency": 177,
+      "usage": "Verb, e.g., Ukulamba ngokudla, to be hungry for food.",
+      "phrases": ["ukulamba kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukoma",
+      "english_translation": "to be thirsty",
+      "frequency": 178,
+      "usage": "Verb, e.g., Ukoma ngamanzi, to be thirsty for water.",
+      "phrases": ["ukoma kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphuza",
+      "english_translation": "to drink",
+      "frequency": 179,
+      "usage": "Verb, e.g., Ukuphuza amanzi, to drink water.",
+      "phrases": ["ukuphuza kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudansa",
+      "english_translation": "to dance",
+      "frequency": 180,
+      "usage": "Verb, e.g., Ukudansa ngomculo, to dance to music.",
+      "phrases": ["ukudansa njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugiya",
+      "english_translation": "to dance (traditional)",
+      "frequency": 181,
+      "usage": "Verb, e.g., Ukugiya ngengoma, to dance with a song.",
+      "phrases": ["ukugiya kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhleka",
+      "english_translation": "to laugh",
+      "frequency": 182,
+      "usage": "Verb, e.g., Ukuhleka ngenxa yokujabula, to laugh because of happiness.",
+      "phrases": ["ukuhleka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhala",
+      "english_translation": "to cry",
+      "frequency": 183,
+      "usage": "Verb, e.g., Ukukhala ngenxa yokudabuka, to cry because of sadness.",
+      "phrases": ["ukukhala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukumangala",
+      "english_translation": "to be surprised",
+      "frequency": 184,
+      "usage": "Verb, e.g., Ukumangala ngesimo, to be surprised by the situation.",
+      "phrases": ["ukumangala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwesaba",
+      "english_translation": "to fear",
+      "frequency": 185,
+      "usage": "Verb, e.g., Ukwesaba izulu, to fear the weather.",
+      "phrases": ["ukwesaba kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwethemba",
+      "english_translation": "to trust",
+      "frequency": 186,
+      "usage": "Verb, e.g., Ukwethemba umngani, to trust a friend.",
+      "phrases": ["ukwethemba ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhononda",
+      "english_translation": "to complain",
+      "frequency": 187,
+      "usage": "Verb, e.g., Ukukhononda ngemisebenzi, to complain about work.",
+      "phrases": ["ukukhononda njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuziqhenya",
+      "english_translation": "to be proud",
+      "frequency": 188,
+      "usage": "Verb, e.g., Ukuziqhenya ngempumelelo, to be proud of success.",
+      "phrases": ["ukuziqhenya kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthulela",
+      "english_translation": "to be quiet",
+      "frequency": 189,
+      "usage": "Verb, e.g., Ukuthulela endaweni, to be quiet in a place.",
+      "phrases": ["ukuthulela kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukudumaza",
+      "english_translation": "to damage",
+      "frequency": 190,
+      "usage": "Verb, e.g., Ukudumaza into, to damage a thing.",
+      "phrases": ["ukudumaza kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukulimaza",
+      "english_translation": "to injure",
+      "frequency": 191,
+      "usage": "Verb, e.g., Ukulimaza umuntu, to injure a person.",
+      "phrases": ["ukulimaza kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwelapha",
+      "english_translation": "to heal",
+      "frequency": 192,
+      "usage": "Verb, e.g., Ukwelapha isilonda, to heal a wound.",
+      "phrases": ["ukwelapha ngokushesha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubhubha",
+      "english_translation": "to be sick",
+      "frequency": 193,
+      "usage": "Verb, e.g., Ukubhubha ngesifo, to be sick with a disease.",
+      "phrases": ["ukubhubha kakhulu"],
+      "synonyms": ["ukugula"]
+    },
+    {
+      "isizulu_text": "ukupholisa",
+      "english_translation": "to cool/heal",
+      "frequency": 194,
+      "usage": "Verb, e.g., Ukupholisa inhliziyo, to cool the heart (to comfort).",
+      "phrases": ["ukupholisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuvocavoca",
+      "english_translation": "to practice",
+      "frequency": 195,
+      "usage": "Verb, e.g., Ukuvocavoca umdlalo, to practice a game.",
+      "phrases": ["ukuvocavoca njalo"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufaneleka",
+      "english_translation": "to be suitable",
+      "frequency": 196,
+      "usage": "Verb, e.g., Ukufaneleka esikhundleni, to be suitable for a position.",
+      "phrases": ["ukufaneleka ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukwahluka",
+      "english_translation": "to differ",
+      "frequency": 197,
+      "usage": "Verb, e.g., Ukwahluka ngokobuhlanga, to differ by race.",
+      "phrases": ["ukwahluka kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufana",
+      "english_translation": "to be similar",
+      "frequency": 198,
+      "usage": "Verb, e.g., Ukufana nobaba, to be similar to father.",
+      "phrases": ["ukufana ngokuphelele"],
+      "synonyms": ["ukufana"]
+    },
+    {
+      "isizulu_text": "ukugwema",
+      "english_translation": "to dodge",
+      "frequency": 199,
+      "usage": "Verb, e.g., Ukugwema intambo, to dodge the rope.",
+      "phrases": ["ukugwema ngobuchule"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuzimela",
+      "english_translation": "to be independent",
+      "frequency": 200,
+      "usage": "Verb, e.g., Ukuzimela ekwenzeni izinto, to be independent in doing things.",
+      "phrases": ["ukuzimela ngokuphelele"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuzalwa",
+      "english_translation": "to be born",
+      "frequency": 201,
+      "usage": "Verb, e.g., Ukuzalwa ekhaya, to be born at home.",
+      "phrases": ["ukuzalwa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhathala",
+      "english_translation": "to be tired",
+      "frequency": 202,
+      "usage": "Verb, e.g., Ukukhathala emsebenzini, to be tired from work.",
+      "phrases": ["ukukhathala kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuncenga",
+      "english_translation": "to beg",
+      "frequency": 203,
+      "usage": "Verb, e.g., Ukuncenga usizo, to beg for help.",
+      "phrases": ["ukuncenga ngokuzithoba"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukupheka",
+      "english_translation": "to cook",
+      "frequency": 204,
+      "usage": "Verb, e.g., Ukupheka ukudla, to cook food.",
+      "phrases": ["ukupheka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukugeza",
+      "english_translation": "to wash",
+      "frequency": 205,
+      "usage": "Verb, e.g., Ukugeza izingubo, to wash clothes.",
+      "phrases": ["ukugeza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuhlanza",
+      "english_translation": "to clean",
+      "frequency": 206,
+      "usage": "Verb, e.g., Ukuhlanza indlu, to clean the house.",
+      "phrases": ["ukuhlanza kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukushayela",
+      "english_translation": "to drive",
+      "frequency": 207,
+      "usage": "Verb, e.g., Ukushayela imoto, to drive a car.",
+      "phrases": ["ukushayela kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubheka",
+      "english_translation": "to look",
+      "frequency": 208,
+      "usage": "Verb, e.g., Ukubheka phezulu, to look up.",
+      "phrases": ["ukubheka kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuthatha",
+      "english_translation": "to take",
+      "frequency": 209,
+      "usage": "Verb, e.g., Ukuthatha incwadi, to take a book.",
+      "phrases": ["ukuthatha kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukunika",
+      "english_translation": "to give",
+      "frequency": 210,
+      "usage": "Verb, e.g., Ukunika imali, to give money.",
+      "phrases": ["ukunika ngokukhululekile"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuxoxa",
+      "english_translation": "to chat",
+      "frequency": 211,
+      "usage": "Verb, e.g., Ukuxoxa nabangani, to chat with friends.",
+      "phrases": ["ukuxoxa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukusabalala",
+      "english_translation": "to spread",
+      "frequency": 212,
+      "usage": "Verb, e.g., Ukusabalala kwezindaba, to spread news.",
+      "phrases": ["ukusabalala ngokushesha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubuyela",
+      "english_translation": "to return",
+      "frequency": 213,
+      "usage": "Verb, e.g., Ukubuyela ekhaya, to return home.",
+      "phrases": ["ukubuyela masinyane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukushintsha",
+      "english_translation": "to change",
+      "frequency": 214,
+      "usage": "Verb, e.g., Ukushintsha izingubo, to change clothes.",
+      "phrases": ["ukushintsha kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufihla",
+      "english_translation": "to hide",
+      "frequency": 215,
+      "usage": "Verb, e.g., Ukufihla into, to hide something.",
+      "phrases": ["ukufihla kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukutholakala",
+      "english_translation": "to be found",
+      "frequency": 216,
+      "usage": "Verb, e.g., Ukutholakala kwemali, to be found of money.",
+      "phrases": ["ukutholakala kalula"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuphuma",
+      "english_translation": "to go out",
+      "frequency": 217,
+      "usage": "Verb, e.g., Ukuphuma endlini, to go out of the house.",
+      "phrases": ["ukuphuma kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukungena",
+      "english_translation": "to enter",
+      "frequency": 218,
+      "usage": "Verb, e.g., Ukungena esikoleni, to enter the school.",
+      "phrases": ["ukungena kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukushaya",
+      "english_translation": "to hit",
+      "frequency": 219,
+      "usage": "Verb, e.g., Ukushaya ibhola, to hit a ball.",
+      "phrases": ["ukushaya kakhulu"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukukhokha",
+      "english_translation": "to pay",
+      "frequency": 220,
+      "usage": "Verb, e.g., Ukukhokha imali, to pay money.",
+      "phrases": ["ukukhokha ngokushesha"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukuboleka",
+      "english_translation": "to borrow",
+      "frequency": 221,
+      "usage": "Verb, e.g., Ukuboleka imali, to borrow money.",
+      "phrases": ["ukuboleka kancane"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukubuyisa",
+      "english_translation": "to return (something)",
+      "frequency": 222,
+      "usage": "Verb, e.g., Ukubuyisa incwadi, to return a book.",
+      "phrases": ["ukubuyisa kahle"],
+      "synonyms": []
+    },
+    {
+      "isizulu_text": "ukufundisa",
+      "english_translation": "to teach",
+      "frequency": 223,
+      "usage": "Verb, e.g., Ukufundisa abafundi, to teach students.",
+      "phrases": ["ukufundisa kah"]
+      }
+  ]
+}
+  ]
+  
+}
+  
+    

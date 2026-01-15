@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IsiZulu Corpus Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!-- Sidebar Start -->
+        <div class="sidebar">
+            <a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+            <!-- Add more icons here if you want -->
+        </div>
+        <div class="user-popup" id="userPopup">
+            <div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#" id="logoutLink">Logout</a>
+            <a href="profile.html">View Profile</a>
+        </div>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <style>
+                    .sidebar {
+                        position: fixed;
+                        top: 0;
+                        left: 0;
+                        width: 64px;
+                        height: 100vh;
+                        background: linear-gradient(120deg, #232a34 80%, #1565c0 100%);
+                        box-shadow: 2px 0 16px rgba(21,101,192,0.18);
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        padding-top: 32px;
+                        z-index: 100;
+                        border-top-right-radius: 32px;
+                        border-bottom-right-radius: 32px;
+                    }
+            .sidebar a {
+                color: #fff;
+                font-size: 2em;
+                margin: 18px 0;
+                transition: color 0.2s, background 0.2s;
+                border-radius: 50%;
+                width: 48px;
+                height: 48px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-decoration: none;
+            }
+            .sidebar a:hover {
+                color: #64b5f6;
+                background: rgba(255,255,255,0.08);
+            }
+            .user-popup {
+                display: none;
+                position: fixed;
+                top: 80px;
+                left: 80px;
+                background: rgba(255,255,255,0.95);
+                border-radius: 18px;
+                box-shadow: 0 8px 32px rgba(21,101,192,0.18);
+                padding: 24px 32px;
+                min-width: 220px;
+                z-index: 200;
+                text-align: center;
+            }
+            .user-popup.active {
+                display: block;
+                animation: fadeIn 0.2s;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(-10px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .user-popup a {
+                display: block;
+                margin: 12px 0;
+                color: #1565c0;
+                font-weight: 600;
+                text-decoration: none;
+                font-size: 1em;
+                transition: color 0.2s;
+            }
+            .user-popup a:hover {
+                color: #1976d2;
+            }
+            .user-popup .profile {
+                font-size: 1.2em;
+                margin-bottom: 8px;
+                color: #222;
+            }
+        </style>
+        <script>
+            const userIcon = document.getElementById('userIcon');
+            const userPopup = document.getElementById('userPopup');
+            document.addEventListener('click', function(e) {
+                if (userIcon.contains(e.target)) {
+                    userPopup.classList.toggle('active');
+                } else if (!userPopup.contains(e.target)) {
+                    userPopup.classList.remove('active');
+                }
+            });
+            document.getElementById('logoutLink').onclick = function() {
+                alert('Logged out!');
+                userPopup.classList.remove('active');
+            };
+        </script>
+        <!-- Sidebar End -->
+    <div class="container" style="max-width: 1000px; margin: 40px auto; padding: 32px 16px; background: rgba(255,255,255,0.18); border-radius: 24px; box-shadow: 0 8px 32px rgba(21,101,192,0.10);">
+        <header>
+            <h1>IsiZulu Corpus Project</h1>
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="corpus.html">Corpus</a>
+        </nav>
+        <main style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.5em; align-items: center;">
+            <section class="card" style="max-width: 700px; margin: 0 auto;">
+                <h2>IsiZulu Corpus Portal</h2>
+                <p>Welcome to the IsiZulu Corpus Portal! This platform empowers users to explore, search, and analyze IsiZulu texts and translations. Whether you are a researcher, educator, developer, or language enthusiast, you’ll find tools and resources to support your work and learning.</p>
+            </section>
+            <section class="card" style="max-width: 700px; margin: 0 auto;">
+                <h3>Features & Benefits</h3>
+                <ul style="text-align:left; max-width:600px; margin:0 auto; color:#1565c0; font-size:1.08em;">
+                    <li>Searchable database of IsiZulu texts and English translations</li>
+                    <li>Word frequency analysis and linguistic insights</li>
+                    <li>Modern, user-friendly interface</li>
+                    <li>Personalized dashboard and profile management</li>
+                    <li>Cookies consent for privacy and compliance</li>
+                </ul>
+            </section>
+            <section class="card" style="max-width: 700px; margin: 0 auto;">
+                <h3>Quick Actions</h3>
+                <div class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center;">
+                    <div class="card" style="min-width: 180px; max-width: 220px;"><a href="#" onclick="openSignupPopup(); return false;">Sign Up</a></div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;"><a href="login.html">Log In</a></div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;"><a href="corpus.html">Search Corpus</a></div>
+                </div>
+            </section>
+        </main>
+<!-- Cookies Consent Popup -->
+<div id="cookies-popup" style="position:fixed; bottom:32px; left:50%; transform:translateX(-50%); background:rgba(255,255,255,0.95); box-shadow:0 4px 24px rgba(21,101,192,0.12); border-radius:18px; padding:24px 32px; z-index:2000; display:flex; flex-direction:column; align-items:center; min-width:320px; max-width:90vw;">
+    <div style="font-size:1.1em; color:#1565c0; margin-bottom:12px; text-align:center;">This website uses cookies to ensure you get the best experience. By continuing, you agree to our <a href="#" style="color:#1976d2; text-decoration:underline;">Cookie Policy</a>.</div>
+    <button onclick="acceptCookies()" style="padding:10px 32px; background:linear-gradient(120deg, #1976d2 60%, #64b5f6 100%); color:#fff; border:none; border-radius:12px; font-weight:600; font-size:1em; cursor:pointer;">Accept</button>
+</div>
+<script>            
+function acceptCookies() {
+    document.getElementById('cookies-popup').style.display = 'none';
+    localStorage.setItem('cookiesAccepted', 'true');
+}
+window.addEventListener('DOMContentLoaded', function() {
+    if(localStorage.getItem('cookiesAccepted') === 'true') {
+        document.getElementById('cookies-popup').style.display = 'none';
+    }
+});
+
+</script>
+
+</body>
+</html>
+
+
+        <footer>
+            <p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+        </footer>
+    </div>
+</div>
+
+<!-- Login Modal -->
+<div id="login-modal" class="auth-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(21,101,192,0.2); justify-content:center; align-items:center; z-index:1000;">
+    <div class="auth-modal-content">
+        <h2>Login</h2>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="login-username">Username or Email</label>
+                <input type="text" id="login-username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <div style="display: flex; align-items: center;">
+                    <input type="password" id="login-password" name="password" required style="flex:1;">
+                    <button type="button" id="toggle-login-password" style="margin-left:8px; padding:4px 8px; background:#4691cf; color:#fff; border:none; border-radius:4px; cursor:pointer;">Show</button>
+                </div>
+            </div>
+            <button type="submit" style="width:100%; padding:10px; background:#4691cf; color:#fff; border:none; border-radius:4px; font-size:1em; cursor:pointer;">Login</button>
+        </form>
+        <div style="margin-top:18px; text-align:center;">
+            <a href="signup.html" style="color:#4691cf; text-decoration:underline; margin-right:16px;">Create Account</a>
+            <a href="forgotpassword.html" style="color:#4691cf; text-decoration:underline;">Forgot Password?</a>
+        </div>
+        <button type="button" onclick="document.getElementById('login-modal').style.display='none';" style="margin-top:12px;">Close</button>
+    </div>
+</div>
+<script>
+// Show modals
+function showSignupModal() {
+    document.getElementById('login-modal').style.display = 'none';
+    document.getElementById('signup-modal').style.display = 'flex';
+}
+function showLoginModal() {
+    document.getElementById('signup-modal').style.display = 'none';
+    document.getElementById('login-modal').style.display = 'flex';
+}
+
+// Password preview toggles
+document.getElementById('toggle-signup-password').addEventListener('click', function() {
+    const pwdInput = document.getElementById('signup-password');
+    if (pwdInput.type === 'password') {
+        pwdInput.type = 'text';
+        this.textContent = 'Hide';
+    } else {
+        pwdInput.type = 'password';
+        this.textContent = 'Show';
+    }
+});
+document.getElementById('toggle-login-password').addEventListener('click', function() {
+    const pwdInput = document.getElementById('login-password');
+    if (pwdInput.type === 'password') {
+        pwdInput.type = 'text';
+        this.textContent = 'Hide';
+    } else {
+        pwdInput.type = 'password';
+        this.textContent = 'Show';
+    }
+});
+</script>
+
+    <script>
+    // Show modal on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        document.getElementById('auth-modal').style.display = 'flex';
+        document.getElementById('main-content').classList.add('blurred');
+    });
+
+    // Account icon dropdown logic
+    document.getElementById('account-nav').onclick = function(e) {
+        e.stopPropagation();
+        const dropdown = document.getElementById('account-dropdown');
+        dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+    };
+    document.body.onclick = function() {
+        document.getElementById('account-dropdown').style.display = 'none';
+    };
+    document.getElementById('logout-btn').onclick = function() {
+        localStorage.removeItem('user');
+        document.getElementById('account-nav').style.display = 'none';
+        document.getElementById('auth-modal').style.display = 'flex';
+        document.getElementById('main-content').classList.add('blurred');
+    };
+
+    // Helper to show user info in nav
+    function showUserNav(user) {
+        document.getElementById('profile-username').textContent = user.username;
+        document.getElementById('profile-fullname').textContent = user.fullname;
+        document.getElementById('profile-email').textContent = user.email;
+        document.getElementById('profile-cell').textContent = user.cell;
+        document.getElementById('account-nav').style.display = 'inline-block';
+    }
+
+    // Close modal and show main content
+    document.getElementById('close-modal').onclick = function() {
+        document.getElementById('auth-modal').style.display = 'none';
+        document.getElementById('main-content').classList.remove('blurred');
+    };
+
+        // Password preview toggle
+        document.getElementById('toggle-password').addEventListener('click', function() {
+            const pwdInput = document.getElementById('modal-password');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                this.textContent = 'Hide';
+            } else {
+                pwdInput.type = 'password';
+                this.textContent = 'Show';
+            }
+        });
+    // Sign in handler
+    document.getElementById('auth-form').onsubmit = async function(e) {
+        e.preventDefault();
+        const username = document.getElementById('modal-username').value;
+        const password = document.getElementById('modal-password').value;
+        // Login request
+    const res = await fetch('/login', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({username, password})
+    });
+    // Open signup popup and blur background
+    function openSignupPopup() {
+        document.getElementById('signup-popup').style.display = 'flex';
+        document.getElementById('main-content').classList.add('blurred');
+        fetch('signup.html')
+            .then(response => response.text())
+            .then(html => {
+                // Extract only the form part from signup.html
+                const tempDiv = document.createElement('div');
+                tempDiv.innerHTML = html;
+                const form = tempDiv.querySelector('.container');
+                document.getElementById('signup-popup-content').innerHTML = form ? form.innerHTML : html;
+                // Add password toggle logic
+                const toggleBtn = document.getElementById('toggle-signup-password');
+                if (toggleBtn) {
+                    toggleBtn.onclick = function() {
+                        const pwdInput = document.getElementById('signup-password');
+                        if (pwdInput.type === 'password') {
+                            pwdInput.type = 'text';
+                            this.textContent = 'Hide';
+                        } else {
+                            pwdInput.type = 'password';
+                            this.textContent = 'Show';
+                        }
+                    };
+                }
+            });
+    }
+    // Close signup popup and unblur background
+    document.addEventListener('click', function(e) {
+        if (e.target.id === 'signup-popup') {
+            document.getElementById('signup-popup').style.display = 'none';
+            document.getElementById('main-content').classList.remove('blurred');
+        }
+    });
+    </script>
+        <script>
+        if (res.ok) {
+            const user = await res.json();
+            localStorage.setItem('user', JSON.stringify(user));
+            showUserNav(user);
+            document.getElementById('auth-modal').style.display = 'none';
+            document.getElementById('main-content').classList.remove('blurred');
+            
+        } else {
+            alert(data.message || 'Login failed');
+        const data = await res.json();
+        }
+        </script>
+    <!-- Signup Popup Modal -->
+    <div id="signup-popup" class="auth-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(21,101,192,0.2); justify-content:center; align-items:center; z-index:1000;">
+        <div id="signup-popup-content" class="auth-modal-content">
+            <section class="card" style="max-width: 700px; margin: 0 auto;">
+                <h2>Create an Account</h2>
+                <form id="signupForm" style="display: flex; flex-direction: column; gap: 1em; align-items: center;">
+                    <label for="fullname">Full Names:</label>
+                    <input type="text" id="fullname" name="fullname" required style="max-width: 320px;">
+                    <label for="cellphone">Cellphone Number:</label>
+                    <input type="text" id="cellphone" name="cellphone" required style="max-width: 320px;">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required style="max-width: 320px;">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required style="max-width: 320px;">
+                    <button type="button" id="togglePassword">Show</button>
+                    <button type="submit">Sign Up</button>
+                </form>
+                <div id="signupMessage" style="margin-top:1em; color:#1565c0; font-weight:600;"></div>
+                <div style="margin-top: 18px; text-align: center;">
+                    <a href="#" onclick="showLoginModal()" style="color: #1565c0; text-decoration: underline; margin-right: 16px; font-weight: 600;">Already have an account? Log in</a>
+                    <a href="forgotpassword.html" style="color: #1565c0; text-decoration: underline; font-weight: 600;">Forgot Password?</a>
+                </div>
+                <button type="button" onclick="document.getElementById('signup-popup').style.display='none'; document.getElementById('main-content').classList.remove('blurred');" style="margin-top:12px;">Close</button>
+            </section>
+        </div>
+    </div>
+    <script>
+    // On page load, show account icon if user is logged in
+    document.addEventListener('DOMContentLoaded', function() {
+        const user = localStorage.getItem('user');
+        if (user) {
+            showUserNav(JSON.parse(user));
+            document.getElementById('auth-modal').style.display = 'none';
+            document.getElementById('main-content').classList.remove('blurred');
+        }
+    });
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+    <script>
+                if (res.ok) {
+            const user = await res.json();
+            localStorage.setItem('user', JSON.stringify(user));
+            showUserNav(user);
+            document.getElementById('auth-modal').style.display = 'none';
+            document.getElementById('main-content').classList.remove('blurred');
+            
+        } else {
+            alert(data.message || 'Login failed');
+       }
+    </script>
+    <script src="sidebar.js"></script>
+    <script>
+        // Show modals
+        function showSignupModal() {
+            document.getElementById('login-modal').style.display = 'none';
+            document.getElementById('signup-modal').style.display = 'flex';
+        }
+        function showLoginModal() {
+            document.getElementById('signup-modal').style.display = 'none';
+            document.getElementById('login-modal').style.display = 'flex';
+        }
+        // Password preview toggles
+        document.getElementById('toggle-signup-password').addEventListener('click', function() {
+            const pwdInput = document.getElementById('signup-password');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                this.textContent = 'Hide';
+            } else {
+                pwdInput.type = 'password';
+                this.textContent = 'Show';
+            }
+        });
+        document.getElementById('toggle-login-password').addEventListener('click', function() {
+            const pwdInput = document.getElementById('login-password');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                this.textContent = 'Hide';
+            } else {
+                pwdInput.type = 'password';
+                this.textContent = 'Show';
+            }
+        });
+        // On page load, show account icon if user is logged in
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = localStorage.getItem('user');
+            if (user) {
+                showUserNav(JSON.parse(user));
+                document.getElementById('auth-modal').style.display = 'none';
+                document.getElementById('main-content').classList.remove('blurred');
+            }
+        });
+        // Close modal and show main content
+        document.getElementById('close-modal').onclick = function() {
+            document.getElementById('auth-modal').style.display = 'none';
+            document.getElementById('main-content').classList.remove('blurred');
+        };
+        // Helper to show user info in nav
+        function showUserNav(user) {
+            document.getElementById('profile-username').textContent = user.username;
+            document.getElementById('profile-fullname').textContent = user.fullname;
+            document.getElementById('profile-email').textContent = user.email;
+            document.getElementById('profile-cell').textContent = user.cell;
+            document.getElementById('account-nav').style.display = 'inline-block';
+        }
+        // Sign in handler
+        document.getElementById('auth-form').onsubmit = async function(e) {  
+            e.preventDefault();
+            const username = document.getElementById('modal-username').value;
+            const password = document.getElementById('modal-password').value;
+            // Login request
+            const res = await fetch('/login', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({username, password})
+            });
+            const data = await res.json();
+            if (res.ok) {
+                const user = await res.json();
+                localStorage.setItem('user', JSON.stringify(user));
+                showUserNav(user);
+                document.getElementById('auth-modal').style.display = 'none';
+                document.getElementById('main-content').classList.remove('blurred');
+                
+            } else {
+                alert(data.message || 'Login failed');
+            }
+        };
+        // Open signup popup and blur background
+        function openSignupPopup() {
+            document.getElementById('signup-popup').style.display = 'flex';
+            document.getElementById('main-content').classList.add('blurred');
+        }
+    // Signup form logic
+    document.getElementById('signupForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const fullname = document.getElementById('fullname').value;
+        const cellphone = document.getElementById('cellphone').value;
+        const email = document.getElementById('email').value;
+        const password = document.getElementById('password').value;
+        const res = await fetch('/signup', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ fullname, cellphone, email, password })
+        });
+        const data = await res.json();
+        const msg = document.getElementById('signupMessage');
+        if (res.ok && data.success) {
+            msg.textContent = 'Sign up successful! Please log in.';
+            msg.style.color = '#1565c0';
+        } else {
+            msg.textContent = data.error || 'Sign up failed.';
+            msg.style.color = '#c00';
+        }
+    });
+    document.getElementById('togglePassword').onclick = function() {
+        const pwdInput = document.getElementById('password');
+        if (pwdInput.type === 'password') {
+            pwdInput.type = 'text';
+            this.textContent = 'Hide';
+        } else {
+            pwdInput.type = 'password';
+            this.textContent = 'Show';
+        }
+    };
+        // Close signup popup and unblur background
+        document.addEventListener('click', function(e) {        
+        
+            if (e.target.id === 'signup-popup') {
+                document.getElementById('signup-popup').style.display = 'none';
+                document.getElementById('main-content').classList.remove('blurred');
+            }
+        });
+
+    </script>
+</body>
+</html> 

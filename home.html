@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | IsiZulu Corpus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar Start -->
+    <div class="sidebar">
+        <a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+    </div>
+    <div class="user-popup" id="userPopup">
+        <div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" id="logoutLink">Logout</a>
+        <a href="profile.html">View Profile</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const userIcon = document.getElementById('userIcon');
+            const userPopup = document.getElementById('userPopup');
+            userIcon.addEventListener('click', function(e) {
+                userPopup.classList.toggle('active');
+                e.stopPropagation();
+            });
+            document.body.addEventListener('click', function(e) {
+                if (!userPopup.contains(e.target)) {
+                    userPopup.classList.remove('active');
+                }
+            });
+            document.getElementById('logoutLink').onclick = function() {
+                alert('Logged out!');
+                userPopup.classList.remove('active');
+            };
+        });
+    </script>
+        <!-- Sidebar End -->
+    <div class="container">
+        <header>
+            <h1>Welcome to IsiZulu Corpus</h1>
+            <p>Explore the IsiZulu language and its rich heritage.</p>
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="corpus.html">Corpus</a>
+            <a href="about.html">About</a>
+        </nav>
+        <main class="center-content">
+            <section class="card card-content">
+                <h2>Introduction</h2>
+                <p>The IsiZulu Corpus is a digital collection of IsiZulu texts, translations, and linguistic resources. It is designed to support research, education, and technology development for IsiZulu speakers and learners. Our platform enables users to browse, search, and analyze IsiZulu texts, helping preserve and advance the language in the digital age.</p>
+            </section>
+            <section class="card card-content">
+                <h2>Why Use the IsiZulu Corpus?</h2>
+                <div class="card-row" style="display: flex; flex-wrap: wrap; gap: 1.5em; justify-content: center;">
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Access a growing database of IsiZulu texts and translations.</div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Support linguistic research and language technology projects.</div>
+                    <div class="card" style="min-width: 180px; max-width: 220px;">Promote the preservation and study of IsiZulu language and culture.</div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Profile | IsiZulu Corpus</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+	<div class="container" style="max-width: 700px; margin: 40px auto;">
+		<section class="card" style="max-width: 500px; margin: 0 auto;">
+			<h2>User Profile</h2>
+			<div style="display: flex; flex-direction: column; align-items: center; gap: 1.2em;">
+				<div style="font-size: 3em; color: #1565c0; margin-bottom: 0.5em;">
+					<i class="fa-solid fa-user-circle"></i>
+				</div>
+				<div style="width: 100%; text-align: left;">
+					<p><strong>Full Name:</strong> <span id="profile-fullname">-</span></p>
+					<p><strong>Username:</strong> <span id="profile-username">-</span></p>
+					<p><strong>Email:</strong> <span id="profile-email">-</span></p>
+					<p><strong>Cellphone:</strong> <span id="profile-cell">-</span></p>
+				</div>
+			</div>
+		</section>
+		<div style="margin-top: 24px; text-align: center;">
+			<button onclick="logoutUser()" style="background:#1565c0; color:#fff; border:none; border-radius:18px; padding:12px 32px; font-size:1em; font-weight:600; cursor:pointer;">Logout</button>
+		</div>
+	</div>
+	<script>
+		// Load user info from localStorage (set after login/signup)
+		document.addEventListener('DOMContentLoaded', function() {
+			const user = JSON.parse(localStorage.getItem('user') || '{}');
+			document.getElementById('profile-fullname').textContent = user.fullname || '-';
+			document.getElementById('profile-username').textContent = user.username || '-';
+			document.getElementById('profile-email').textContent = user.email || '-';
+			document.getElementById('profile-cell').textContent = user.cell || '-';
+		});
+		function logoutUser() {
+			localStorage.removeItem('user');
+			window.location.href = 'index.html';
+		}
+	</script>
+</body>
+</html>

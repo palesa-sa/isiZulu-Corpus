@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up | IsiZulu Corpus Project</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 32px 16px;
+      background: rgba(255,255,255,0.18);
+      border-radius: 24px;
+      box-shadow: 0 8px 32px rgba(21,101,192,0.10);
+    }
+    .card {
+      background: rgba(255,255,255,0.35);
+      border-radius: 18px;
+      box-shadow: 0 2px 8px rgba(21,101,192,0.10);
+      padding: 40px 32px;
+      margin-bottom: 18px;
+      max-width: 480px;
+      width: 100%;
+      margin: 0 auto 18px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.3em;
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto;
+      align-items: center;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    label {
+      font-weight: 600;
+      color: #1565c0;
+      margin-bottom: 4px;
+      text-align: left;
+    }
+    input[type="text"], input[type="email"], input[type="password"] {
+      max-width: 380px;
+      width: 100%;
+      padding: 16px 22px;
+      border: 1.5px solid #1976d2;
+      border-radius: 22px;
+      background: rgba(255,255,255,0.45);
+      color: #1565c0;
+      font-size: 1.13em;
+      outline: none;
+      box-shadow: 0 2px 8px rgba(21,101,192,0.10);
+      margin-bottom: 10px;
+    }
+    button {
+      background: #1565c0;
+      color: #fff;
+      border: none;
+      border-radius: 18px;
+      padding: 12px 0;
+      font-size: 1em;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    button:hover {
+      background: #1976d2;
+    }
+    .links {
+      text-align: center;
+      margin-top: 18px;
+    }
+    .links a {
+      color: #1565c0;
+      text-decoration: underline;
+      margin: 0 12px;
+    }
+    footer {
+      text-align: center;
+      color: #1565c0;
+      margin-top: 32px;
+      font-size: 1em;
+      opacity: 0.85;
+    }
+    .user-popup {
+      display: none;
+      position: absolute;
+      top: 50px;
+      left: 20px;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .user-popup.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar Start -->
+  <div class="sidebar">
+    <a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+  </div>
+  <div class="user-popup" id="userPopup">
+    <div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="#" id="logoutLink">Logout</a>
+    <a href="profile.html">View Profile</a>
+  </div>
+  <!-- Sidebar End -->
+
+  <div class="container">
+    <header>
+      <h1>Sign Up</h1>
+    </header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="corpus.html">Corpus</a>
+    </nav>
+
+    <main style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 2.5em; align-items: center;">
+      <section class="card">
+        <h2>Create an Account</h2>
+        <form id="signupForm">
+          <label for="fullname">Full Names:</label>
+          <input type="text" id="fullname" name="fullname" required />
+
+          <label for="cellphone">Cellphone Number:</label>
+          <input type="text" id="cellphone" name="cellphone" required />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="password">Password:</label>
+          <div style="display: flex; align-items: center;">
+            <input type="password" id="password" name="password" required style="flex:1;"/>
+          </div>
+
+          <button type="submit">Sign Up</button>
+        </form>
+        <div id="signupMessage" style="margin-top:1em; font-weight:600;"></div>
+
+        <div style="margin-top: 18px; text-align: center;">
+          <a href="login.html">Already have an account? Log in</a> |
+          <a href="forgotpassword.html">Forgot Password?</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Sidebar toggle
+    const userIcon = document.getElementById('userIcon');
+    const userPopup = document.getElementById('userPopup');
+    document.addEventListener('click', function(e) {
+      if (userIcon.contains(e.target)) {
+        userPopup.classList.toggle('active');
+      } else if (!userPopup.contains(e.target)) {
+        userPopup.classList.remove('active');
+      }
+    });
+    document.getElementById('logoutLink').onclick = function() {
+      alert('Logged out!');
+      userPopup.classList.remove('active');
+    };
+
+    // Signup logic
+    document.getElementById('signupForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const fullname = document.getElementById('fullname').value;
+      const cellphone = document.getElementById('cellphone').value;
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+
+      try {
+        const res = await fetch('/signup', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fullname, cellphone, email, password })
+        });
+        const data = await res.json();
+        const msg = document.getElementById('signupMessage');
+        if (res.ok && data.success) {
+          msg.textContent = 'Sign up successful! Please log in.';
+          msg.style.color = '#1565c0';
+        } else {
+          msg.textContent = data.error || 'Sign up failed.';
+          msg.style.color = '#c00';
+        }
+      } catch (err) {
+        document.getElementById('signupMessage').textContent = 'Error connecting to server.';
+        document.getElementById('signupMessage').style.color = '#c00';
+      }
+    });
+
+    // Toggle password
+    document.getElementById('togglePassword').addEventListener('click', function() {
+      const pwdInput = document.getElementById('password');
+      if (pwdInput.type === 'password') {
+        pwdInput.type = 'text';
+        this.textContent = 'Hide';
+      } else {
+        pwdInput.type = 'password';
+        this.textContent = 'Show';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | IsiZulu Corpus</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+.about-horizontal-row {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5em;
+    justify-content: flex-start;
+    align-items: stretch;
+    width: 100%;
+    overflow-x: auto;
+    margin: 0 auto 1.5em auto;
+    padding-bottom: 0.5em;
+    scrollbar-width: thin;
+}
+</style>
+
+<body>
+
+    <div class="sidebar">
+        <a href="#" id="userIcon"><i class="fas fa-user"></i></a>
+    </div>
+    <div class="user-popup" id="userPopup">
+        <div class="profile"><i class="fas fa-user-circle"></i> User Profile</div>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" id="logoutLink">Logout</a>
+        <a href="profile.html">View Profile</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const userIcon = document.getElementById('userIcon');
+            const userPopup = document.getElementById('userPopup');
+            userIcon.addEventListener('click', function(e) {
+                userPopup.classList.toggle('active');
+                e.stopPropagation();
+            });
+            document.body.addEventListener('click', function(e) {
+                if (!userPopup.contains(e.target)) {
+                    userPopup.classList.remove('active');
+                }
+            });
+            document.getElementById('logoutLink').onclick = function() {
+                alert('Logged out!');
+                userPopup.classList.remove('active');
+            };
+        });
+    </script>
+    <!-- Sidebar End -->
+    <div class="container">
+        <header>
+            <h1>About the IsiZulu Corpus Project</h1>
+        </header>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="corpus.html">Corpus</a>
+        </nav>
+        <main class="center-content">
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>About the IsiZulu Corpus Project</h2>
+                <p style="font-size:1.13em; color:#1a237e; font-weight:500; max-width:700px; margin:0 auto 1.2em auto; text-align:center; line-height:1.6;">The IsiZulu Corpus Project is dedicated to building a comprehensive digital resource for the IsiZulu language. Our mission is to support research, education, and technology development for IsiZulu speakers and learners. We provide curated corpora, linguistic datasets, and modern tools for researchers, educators, and developers.</p>
+                <ul style="text-align:left; max-width:650px; margin:1.2em auto 0 auto; color:#1565c0; font-size:1.08em; padding-left:1.2em; line-height:1.5;">
+                    <li><strong>Open Access:</strong> All resources are freely available for academic and personal use.</li>
+                    <li><strong>Community Driven:</strong> Contributions from native speakers and linguists are welcome.</li>
+                    <li><strong>Modern Technology:</strong> Built with the latest web and data science tools for accessibility and scalability.</li>
+                </ul>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h3>Features</h3>
+                <div class="about-horizontal-row">
+                    <div class="mini-card">Searchable database of IsiZulu texts</div>
+                    <div class="mini-card">English translations</div>
+                    <div class="mini-card">Word frequency analysis</div>
+                    <div class="mini-card">User-friendly interface</div>
+                    <div class="mini-card">Personalized dashboard and user profile</div>
+                    <div class="mini-card">Cookies consent for privacy and compliance</div>
+                </div>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h3>Our Goals</h3>
+                <div class="about-horizontal-row">
+                    <div class="mini-card">Preserve IsiZulu language and culture</div>
+                    <div class="mini-card">Support linguistic research</div>
+                    <div class="mini-card">Enable language technology development</div>
+                    <div class="mini-card">Promote digital inclusion and language equity</div>
+                </div>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>Project Aim</h2>
+                <p style="font-size:1.13em; color:#1a237e; font-weight:500; max-width:700px; margin:0 auto 1.2em auto; text-align:center; line-height:1.6;">The IsiZulu Corpus project aims to build a comprehensive, accessible, and modern isiZulu language corpus to support research, education, and technological development. We provide high-quality, searchable textual datasets and linguistic tools to empower:</p>
+                <div class="about-horizontal-row">
+                    <div class="mini-card"><strong>Academic researchers:</strong><br> Linguistics, sociolinguistics, translation, and language preservation.</div>
+                    <div class="mini-card"><strong>Developers:</strong><br> Natural language processing models (translation, sentiment analysis) for low-resource languages.</div>
+                    <div class="mini-card"><strong>Educators:</strong><br> Teaching isiZulu, creating learning materials, and promoting mother-tongue literacy.</div>
+                    <div class="mini-card"><strong>Cultural & heritage organizations:</strong><br> Preserving and promoting isiZulu language and literature.</div>
+                    <div class="mini-card"><strong>Students & learners:</strong><br> Accessing authentic isiZulu texts and translations for study and practice.</div>
+                </div>
+                <p style="margin-top:1em; color:#1976d2; text-align:center;">By empowering these users with curated corpora, we strive to enhance language equity, digital inclusion, and linguistic research across Southern Africa.</p>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>The Bigger Picture: Why IsiZulu Matters</h2>
+                <div class="about-horizontal-row">
+                    <div class="mini-card">IsiZulu is one of the most widely spoken languages in Southern Africa.</div>
+                    <div class="mini-card">Digital resources help preserve and revitalize indigenous languages.</div>
+                    <div class="mini-card">Language technology enables new opportunities for education and communication.</div>
+                </div>
+                <div class="about-horizontal-row">
+                    <div class="mini-card"><strong>1. Census 2022:</strong><br> IsiZulu is South Africa’s most spoken home language, with 24.4% of adults (~14.6 million people) using it as their first language. It dominates KwaZulu-Natal (~80% of the population) and is the second-largest in Gauteng (~23%).</div>
+                    <div class="mini-card"><strong>2. National Multilingualism:</strong><br> South Africa recognizes 12 official languages (plus Sign Language since 2023). IsiZulu, with the largest first-language speaker base, is central to education, media, and public service delivery.</div>
+                    <div class="mini-card"><strong>3. Resource Need in AI & Translation:</strong><br> There is a scarcity of linguistic resources for isiZulu, complicating NLP tool development. Recent datasets (e.g., AFRIDOC-MT) have improved machine translation and research for isiZulu, especially in health and IT domains.</div>
+                </div>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>Why This Corpus Matters</h2>
+                <div class="about-horizontal-row">
+                    <div class="mini-card"><strong>Empowering research & technology:</strong><br> Enables NLP researchers to train better machine translation, sentiment analysis, speech recognition, and language models tailored for isiZulu.</div>
+                    <div class="mini-card"><strong>Promoting language equity:</strong><br> Supports educational and cultural preservation efforts, giving isiZulu equal technological representation.</div>
+                    <div class="mini-card"><strong>Boosting multilingualism:</strong><br> As South Africa prioritizes language access, the corpus supports efforts to provide services and content in isiZulu.</div>
+                </div>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>Our Project Includes</h2>
+                <div class="about-horizontal-row">
+                    <div class="mini-card">Curated isiZulu text corpora</div>
+                    <div class="mini-card">Searchable linguistic datasets</div>
+                    <div class="mini-card">Tools for research and education</div>
+                    <div class="mini-card">Resources for developers and educators</div>
+                </div>
+            </section>
+            <section class="card card-content" style="max-width: 900px; margin: 0 auto;">
+                <h2>Contact</h2>
+                <p style="font-size:1.13em; color:#1a237e; font-weight:500; max-width:700px; margin:0 auto 1.2em auto; text-align:center; line-height:1.6;">For inquiries, collaborations, or feedback, please contact the IsiZulu Corpus Project Group 8 at <a href="mailto:info@isizulucorpus.org">info@isizulucorpus.org</a>.</p>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 IsiZulu Corpus Project Group 8. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
+</body>
+<style>
+.about-title {
+    font-size: 2em;
+    color: #1565c0;
+    margin-bottom: 14px;
+    text-align: center;
+}
+.about-lead {
+    font-size: 1.08em;
+    color: #1a237e;
+    font-weight: 500;
+    margin-bottom: 0;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.about-list {
+    text-align: left;
+    max-width: 600px;
+    margin: 1.2em auto 0 auto;
+    color: #1565c0;
+    font-size: 1.02em;
+    padding-left: 1.2em;
+}
+</style>
+</head>
+
+</html>
